@@ -1,0 +1,51 @@
+
+
+## Columns
+
+:::: {layout="[0.5, 0.5]"}
+
+:::{#firstcol}
+
+```argdown
+[Hauptthese]: Ich bin die Formulierung
+der Hauptthese
+
+<A1>: Stützendes Argument
+
+(1) [A1-P1]: Erste Prämisse
+(2) Zweite Prämisse
+-- aus 1,2 mit ... --
+(3) [Hauptthese]
+
+<A2>: Angreifendes Argument
+
+(1) Erste Prämisse
+(2) Zweite Prämisse
+  <- <A3>
+-- aus 1,2 mit ... --
+(3) Konklusion
+  -> [Hauptthese]
+
+<A3>: Entkräftung von A2
+
+(1) Erste Prämisse
+(2) Zweite Prämisse
+-- aus 1,2 mit ... --
+(3) Konklusion
+
+<A4>: Stützung von A1
+
+(1) Erste Prämisse
+(2) Zweite Prämisse
+-- aus 1,2 mit ... --
+(3) [A1-P1]
+```
+:::
+
+:::{#secondcol}
+
+asdf
+
+:::
+
+::::

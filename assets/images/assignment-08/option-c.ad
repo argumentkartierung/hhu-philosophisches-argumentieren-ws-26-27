@@ -1,0 +1,14 @@
+<A1>: Erstes Argument
+  <+ [T1]: p
+
+<A2>: Zweites Argument
+  -> [T1]
+  
+<A3>: Drittes Argument
+  -> [T1]
+
+[T2]: v
+  +> <A3>
+
+[T3]: w
+  +> <A3>

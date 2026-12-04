@@ -1,6 +1,6 @@
 ---
 title: "Sitzung 8 (04.12.2026)"
-subtitle: "Erstellung von Argumentkarten mit Argdown" 
+subtitle: "Erstellung von Argumentkarten mit Argdown (1)" 
 date: "2026-12-04"
 status: "published"
 lang: "de"
@@ -28,6 +28,22 @@ Zentrale Fragen:
 
 
 
+
+
+
+
+
+## {{< fa display >}} Folien
+
+ [Folien im Vollbildmodus](../slides/folien-sitzung-08.html){target="_blank"}   | [Folien als PDF](../slides/folien-sitzung-08.pdf){target="_blank"} 
+
+
+```{=html}
+<iframe class="slide-deck" src="../slides/folien-sitzung-08.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+
+
  
 
 <!-- Uncomment the following section to add content to the module page. You can use Markdown and Quarto syntax. -->
@@ -37,6 +53,29 @@ Zentrale Fragen:
 
 TODO: Add content.
 -->
+
+
+
+## {{< fa folder-open >}} Materialien
+
+
+
+
+- **Folien**: [{{< fa link >}}](../slides/folien-sitzung-08.html) | [{{< fa file-pdf >}}](../slides/folien-sitzung-08.pdf)
+
+
+
+
+
+- **Notizen**: [{{< fa link >}}](../notes/notes-08.html) | [{{< fa file-pdf >}}](../notes/notes-08.pdf)
+
+
+
+
+
+- **Übungsblatt**: [{{< fa link >}}](../assignments/assignment-08.html) | [{{< fa file-pdf >}}](../assignments/assignment-08.pdf)
+
+
 
 
 

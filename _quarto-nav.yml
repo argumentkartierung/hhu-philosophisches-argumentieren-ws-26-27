@@ -107,8 +107,14 @@ website:
 
 
 
-        - text: "Sitzung 8"
+        - section: "Sitzung 8"
           href: content/modules/sitzung-08.qmd
+          contents:
+            - text: "Notizen"
+              href: "content/notes/notes-08.qmd"
+            - text: "\u00dcbungsblatt"
+              href: "content/assignments/assignment-08.qmd"
+
 
 
 
@@ -166,4 +172,6 @@ website:
 
         - text: "Wichtige Definitionen \u0026 Schlussmuster"
           href: "content/handout-schlussmuster-definitionen.qmd"
+        - text: "Argdown Guide"
+          href: "content/argdown-guide/argdown-guide.qmd"
 

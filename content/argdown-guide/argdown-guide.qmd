@@ -1,0 +1,806 @@
+---
+title: "Handout: Argdown Guide"
+author: "Sebastian Cacean"
+organization: "Heinrich-Heine-Universität Düsseldorf"
+institute: "Institut für Philosophie"
+email: "sebastian.cacean@hhu.de"
+course: "Übung Philosophisches Argumentieren"
+term: "WS 26/27"
+lang: "de"
+format:
+  html: default
+  pdf: 
+    number-sections: true
+    include-in-header:
+      - text: |
+          \AtBeginDocument{\floatplacement{ad}{H}}
+          \makeatletter
+          \def\argdown@rowrule{\noalign{\ifnum0=`}\fi
+            \futurenonspacelet\@tempa\argdown@rowrulecheck}
+          \def\argdown@rowrulecheck{%
+            \ifx\@tempa\midrule\else\ifx\@tempa\end\else
+              \vskip\aboverulesep
+              \hrule height\lightrulewidth
+              \vskip\belowrulesep
+            \fi\fi
+            \ifnum0=`{\fi}}
+          \apptocmd{\LT@tabularcr}{\argdown@rowrule}
+            {}{\PackageError{argdown-row-rules}{Could not patch longtable}{}}
+          \makeatother
+crossref:
+  custom:
+    - kind: float
+      reference-prefix: Argdown Beispiel
+      key: ad
+      latex-env: ad
+    - kind: float
+      reference-prefix: Argumentkarte
+      key: admap
+      latex-env: admap
+
+---
+
+[Argdown](https://argdown.org/) ist eine [Markdown](https://daringfireball.net/projects/markdown/)-inspirierte Syntax, um die interne Struktur von Argumenten und deren Beziehungen anzugeben. Mit so erstellten Argdown-Dateien lassen sich beispielsweise Argumentkarten mit Hilfe von Programmen generieren.
+
+Mit Argumentkarten lassen sich die argumentativen Zusammenhänge zwischen Argumenten und deren interne Struktur visualisieren. Sie bestehen aus zwei Arten von Elementen (Argumentkästen und Aussagekästen), die durch zwei Arten von Relationen (Stützung und Angriff) verknüpft werden können. 
+
+Die Argdown-Syntax umfasst zahlreiche Ausdrucksmöglichkeiten, wovon in diesem Guide nur die Grundlagen dargestellt werden. Eine ausführlichere Darstellung bietet die [offizielle Argdown-Dokumentation](https://argdown.org/).
+
+::: {.callout-note}
+## Die Grundideen von Argdown
++ Argumente und deren Beziehungen werden in einfachen Textdateien gemäß festgelegten Syntaxregeln beschrieben.
++ Die Argdown-Syntax kann von Programmen gelesen werden, um daraus zum Beispiel automatisch Argumentkarten zu erstellen.
+:::
+
+## Argdown Tools
+
+Argdown Dateien können mit beliebigen Texteditoren erstellt werden. Die folgenden Tools unterstützen die Erstellung von Argdowndateien durch Syntax Highlighting und die Generierung von Argumentkarten in verschiedenen Bildformaten.
+
+:::{.callout-note}
+## Argdown Tools
++ [Visual Studio Code for the Web](https://vscode.dev/) (kurz: VS Code Web): VS Code Web ist ein Texteditor, der im Browser genutzt werden kann. Dadurch muss kein Programm installiert werden. Allerdings gibt es u.U. Probleme mit bestimmten Browsern. Am besten werden [Chrome](https://www.google.com/chrome/) und [Microsoft Edge](https://www.microsoft.com/edge) unterstützt. 
++ [Visual Studio Code](https://code.visualstudio.com/) ist die Desktop Version von VS Code. Sie bietet die meisten Funktionen, erfordert allerdings die Installation des Programms auf dem Rechner. Darüber hinaus gibt es keine offiziell unterstützte Version für Tablets und Smartphones.
++ [Argdown-Sandbox](https://argdown.org/sandbox/html): Die Argdown Sandbox funktioniert in jedem Browser und hat genügend Funktionen zum Ausprobieren. Es lassen sich allerdings weder lokale Dateien direkt öffnen noch abspeichern. (Man muss den Inhalt manuell kopieren und einfügen, um Dateien zu speichern oder zu laden.)
+:::
+
+Für den Einstieg empfehlen wir die Verwendung von VS Code Web zusammen mit der Argdown Extension. Wenn Sie die folgenden Hinweise beachten, können Sie die Beispiele des Guides gleich selbst ausprobieren.
+
+
+### Installation der Argdown Extension in VS Code Web
+
+VS Code Web kann direkt im Browser genutzt werden. Man muss allerdings die Argdown Extension installieren, die Syntax Highlighting und die Generierung von Argumentkarten bereitstellt.
+
+::: {.list-table tbl-colwidths="[40,60]"}
+
+- - 1. Öffnen Sie [VS Code Web](https://vscode.dev/) unter <https://vscode.dev/> in Ihrem Browser.
+  - 
+- - 2. Klicken Sie in der linken Seitenleiste auf das Erweiterungssymbol (Quadrat mit vier kleinen Quadraten). Alternativ können Sie die Erweiterungsansicht durch die Tastenkombination `Ctrl+Shift+X` (Windows/Linux) bzw. `Cmd+Shift+X` (Mac) öffnen.
+  - ![](vs-code-web-01-2.png)
+- - 3. Geben Sie in das Suchfeld „Argdown“ ein und installieren Sie anschließend die Argdown Extension durch Klicken auf `Installieren`. Die Extension wird im Browser Cache gespeichert und muss nicht erneut installiert werden, wenn man VS Code Web das nächste Mal öffnet.
+  - ![](vs-code-web-02-2.png)
+:::
+
+::: {.callout-tip}
+Die hier beschriebenen Schritte für VS Code Web sind bis auf Kleinigkeiten identisch mit der Desktop-Version von VS Code.
+:::
+
+### Erstellen, Öffnen und Speichern von Argdown-Dateien in VS Code Web
+
+::: {.list-table tbl-colwidths="[40,60]"}
+- - []{colspan=2} **Erstellung von Argdown-Dateien**
+- - 1. Klicken Sie in der linken Seitenleiste auf das Menüsymbol (drei horizontale Striche). Klicken Sie anschließend in der geöffneten Menüleiste auf `Datei` und wählen Sie `Neue Datei...`. 
+  - ![](vs-code-web-03-2.png)
+- - 2. Geben Sie einen Namen für die neue Datei mit der Endung `.argdown` oder `.ad` ein und bestätigen Sie mit `Enter`. Dann öffnet sich ein Dialog, in dem Sie den Speicherort für die Datei bestimmen können. Die neue Datei wird nun im Editor geöffnet und kann bearbeitet werden.
+  - 
+- - 3. Über die Menüleiste können Sie die Datei jederzeit speichern, indem Sie auf `Datei` und dann auf `Speichern` (bzw. `Speichern unter...`) klicken. 
+  - 
+:::
+
+::: {.callout-caution}
+Mit Firefox kann es zu Problemen beim Erstellen, Öffnen und Speichern von Argdowndateien in VS Code Web kommen. Abhängig vom Betriebssystem und der Firefox-Version kann die Fehlermeldung `Opening Local Folders is Unsupported` erscheinen. In diesem Fall empfiehlt es sich, auf Chrome oder Edge umzusteigen. In manchen Fällen kann das Problem umgangen werden, ohne den Browser wechseln zu müssen. Details sind im Anhang beschrieben.
+:::
+
+::: {.list-table tbl-colwidths="[40,60]"}
+- - []{colspan=2} **Öffnen von Argdown-Dateien**
+- - 1. Klicken Sie in der linken Seitenleiste auf das Menüsymbol (drei horizontale Striche). Klicken Sie anschließend in der geöffneten Menüleiste auf `Datei öffnen`. Anschließend öffnet sich ein Dialog, in dem Sie die gewünschte Argdown-Datei auswählen und öffnen können.
+  - ![](vs-code-web-04-2.png)
+- - 2. Über die Menüleiste können Sie die Datei jederzeit speichern, indem Sie auf `Datei` und dann auf `Speichern` (bzw. `Speichern unter...`) klicken.
+  - 
+:::
+
+### Generierung von Argumentkarten mit VS Code Web
+
+Mit der Argdown-Extension können Sie in VS Code Web Argumentkarten aus Ihren Argdown-Dateien generieren.
+
+::: {.list-table tbl-colwidths="[40,60]"}
+- - 1. Öffnen Sie die Argumentkartenvorschau, indem Sie auf das Vorschau-Symbol mit der Lupe in der oberen Leiste klicken. Alternativ können Sie die Vorschau auch über die Tastenkombination `Strg+K` dann `V` unter Windows/Linux bzw. `Cmd+K` dann `V` unter macOS öffnen.
+  - ![](vs-code-web-10-2.png)
+- - 2. In der Argumentkartenvorschau gibt es zwei Varianten der Argumentkartenvorschau (`Viz.js Map` und `Dagre Map`), die sich leicht im Layout unterscheiden.
+  - ![](vs-code-web-11.png)
+:::
+
+::: {.callout-tip}
+In VS Code Web können die Argumentkarten über die Argdown-Extension leider nicht als Bildateien direkt gespeichert werden. Das geht nur mit der Desktop-Version von VS Code. Alternativ können Sie bspw. einen Screenshot der Argumentkarte erstellen oder die [Argdown-Sandbox](https://argdown.org/sandbox/) verwenden, um die Karten als Bilddateien zu exportieren.
+:::
+
+## Einfache Argumentkarten mit Argdown
+
+Argumente besitzen eine zum Teil komplexe interne Struktur. Sie bestehen aus Prämissen, gegebenenfalls Zwischenkonklusionen und einer Konklusion. *Einfache Argumentkarten* sind Argumentkarten, in denen die Angriffs- und Stützungsbeziehungen zwischen Argumenten ohne Berücksichtigung der internen Prämissen-Konklusion-Struktur beschrieben werden.  In einfachen Argumentkarten wird somit nicht angegeben, auf welche internen Argumentelemente sich eingehende Argumentbeziehungen beziehen. Darüber hinaus gibt es keine weitergehende Erläuterung, was in einfachen Argumentenkarten genau mit "Stützung" und "Angriff" gemeint ist. Einfache Argumentkarten können benutzt werden, um die Makrostruktur einer Debatte zu visualisieren, bevor man mit deren detaillierten Analyse beginnt.
+
+### Aussagen und Argumente
+
+Aussagen können in Argdown durch die Verwendung eckiger Klammern `[...]: ...` erstellt werden. Innerhalb der Klammern wird der Titel beziehungsweise der Name der Aussage angegeben; nach dem Doppelpunkt folgt die Formulierung der Aussage. Erstellt man Aussagen die über diese Syntax, werden sie in Argumentkarten durch Aussagekästen mit einem weißen Hintergrund dargestellt.^[Der Argdown-Parser enthält unterschiedliche Möglichkeiten dieses Verhalten anders [zu konfigurieren](https://argdown.org/guide/creating-statement-and-argument-nodes.html#choosing-a-statementselectionmode).]
+
+Argumente werden durch die Verwendung spitzer Klammern über `<...>: ...` oder `<...>` erstellt. Argumentkästen werden mit einem farbigen Hintergrund dargestellt. Innerhalb der Klammern wird der Titel beziehungsweise der Name des Arguments angegeben. Der Verwendung des Doppelpunktes ermöglicht es, die Hauptidee des Arguments kurz zu  beschreiben. 
+
+### Angriffs- und Stützungsbeziehungen
+
+Angriffs- und Stützungsbeziehungen werden durch die Verwendung angedeuteter Pfeile definiert: Mit `->` (bzw. `<-`) wird ein Angriff und mit `+>` (bzw. `<+`) eine Stützung ausgedrückt. Stützungsbeziehungen werden in Argumentkarten durch grüne Pfeile dargestellt und Angriffsbeziehungen durch rote Pfeile.
+
+Im schematischen @ad-1 werden eine Hauptthese (`[T1]`), ein die Hauptthese stützendes Argument (`<A1>`) sowie ein Einwand gegen die Hauptthese (`<A2>`) formuliert.
+
+:::: {layout="[0.45, 0.55]" layout-valign="center"}
+
+:::{#ad-1}
+```argdown
+[T1]: Formulierung der 
+Hauptthese 
+  <+ <A1>: Formulierung des
+     stützenden Arguments
+  <- <A2>: Formulierung des
+     Einwands gegen die Hauptthese
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+[T1]: Formulierung der 
+Hauptthese 
+  <+ <A1>: Formulierung des
+     stützenden Arguments
+  <- <A2>: Formulierung des
+     Einwands gegen die Hauptthese
+```
+:::
+
+::::
+
+Wie im @ad-1 illustriert, gibt die Einrückung an, auf welche Elemente sich die angegebenen Argumentbeziehungen beziehen. Diese Einrückungen können durch Leerzeichen oder Tabs erzeugt werden. 
+
+Verschachtelte Einrückungen können verwendet werden, um komplexere Argumentstrukturen zu beschreiben:^[Für Details, siehe <https://argdown.org/syntax/#relations>.] @ad-2 erweitert die vorherige Struktur um eine Entkräftung des Einwands durch die Formulierung eines weiteren Arguments (`<A3>`), das den Einwand angreift. `<A1>` und `<A2>` sind gegenüber `[T1]` eingerückt. Das signalisert, dass sich die angegebenen Argumentbeziehungen auf `[T1]` beziehen. `<A3>` ist gegenüber `<A2>` eingerückt, was anzeigt, dass sich die Argumentbeziehung auf `<A2>` bezieht. Auf diese Weise lassen sich beliebig tiefe Argumenthierarchien erstellen.
+
+:::: {layout="[0.45, 0.55]" layout-valign="center"}
+
+:::{#ad-2}
+```argdown
+[T1]: Formulierung der 
+Hauptthese 
+  <+ <A1>: Formulierung des
+     stützenden Arguments
+  <- <A2>: Formulierung des
+     Einwands gegen die Hauptthese
+    <- <A3>: Formulierung des
+    entkräftenden Arguments
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+[T1]: Formulierung der 
+Hauptthese 
+  <+ <A1>: Formulierung des
+     stützenden Arguments
+  <- <A2>: Formulierung des
+     Einwands gegen die Hauptthese
+    <- <A3>: Formulierung des
+    entkräftenden Arguments
+```
+:::
+
+::::
+
+### Referenzierungen von Aussagen und Argumenten
+
+Der Doppelpunkt hinter den Klammern signalisiert, dass eine Aussage bzw. ein Argument neu definiert wird. Ein bereits definiertes Element kann aber auch über seinen Titel bzw. Namen referenziert werden, indem man die Klammern mit dem entsprechenden Titel bzw. Namen ohne Doppelpunkt verwendet.^[VS Code mit der Argdown Extension bietet über Autovervollständigung praktische Unterstützung: Fängt man an Elemente zu referenzieren, schlägt VS Code passende Vervollständigungen vor.] Damit lassen sich zum Beispiel Argumentbeziehungen unabhängig von der Definition der Elemente beschreiben. @ad-3 beschreibt dieselben Elemente und Argumentbeziehungen wie im @ad-2, indem es bereits definierten Elemente referenziert. Erst werden die Hauptthese und die Argumente ohne deren Argumentbeziehungen beschrieben, danach werden die Argumentbeziehungen durch die Referenzierung der bereits definierten Elemente formuliert.
+
+:::: {layout="[0.45, 0.55]" layout-valign="center"}
+
+:::{#ad-3 fig-pos="H"}
+```argdown
+[T1]: Formulierung der Hauptthese 
+
+<A1>: Formulierung des stützenden
+Arguments
+
+<A2>: Formulierung des Einwands 
+gegen die Hauptthese
+
+<A3>: Formulierung des 
+entkräftenden Arguments
+
+[T1]
+  <+ <A1>
+  <- <A2>
+
+<A2>
+  <- <A3>
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+[T1]: Formulierung der Hauptthese 
+
+<A1>: Formulierung des stützenden
+Arguments
+
+<A2>: Formulierung des Einwands 
+gegen die Hauptthese
+
+<A3>: Formulierung des 
+entkräftenden Arguments
+
+[T1]
+  <+ <A1>
+  <- <A2>
+
+<A2>
+  <- <A3>
+```
+:::
+
+::::
+
+
+
+
+### Zusammenfassung der bisher dargestellten Grundsyntax
+
+::: {.list-table tbl-colwidths="[45,30,25]"}
+- - Argdownsyntax
+  - Bedeutung
+  - Argumentkarte
+
+- - ```argdown 
+    [Aussagentitel]: Formulierung der
+    Aussage. 
+    ```
+  - **Definition einer Aussage**
+    mit dem Titel `Aussagentitel`
+    und `Formulierung der
+    Aussage.` als Aussage.
+  - ```argdown-map
+    ===
+    selection:
+      excludeDisconnected: false
+    ===
+    [Aussagentitel]: Formulierung der Aussage.
+    ```
+
+- - ```argdown 
+    <Argumenttitel>: Formulierung des
+    Arguments. 
+    ```
+  - **Definition eines Arguments**
+    mit dem Titel `Argumenttitel`
+    und `Formulierung der
+    Arguments.` als Beschreibung.
+  - ```argdown-map
+    ===
+    selection:
+      excludeDisconnected: false
+    ===
+    <Argumenttitel>: Formulierung der Arguments.
+    ```
+
+- - ```argdown 
+    [T1]: ...
+      <+ <A1>: ...
+    ```
+    oder
+    ```argdown 
+    <A1>: ...
+      +> [T1]: ...
+    ```
+  - Formulierung eines die These 
+    `T1` **stützenden Arguments** `A1`.
+  - ```argdown-map
+    [T1]: ...
+      <+ <A1>: ...
+    ```
+
+- - ```argdown 
+    [T1]: ...
+      <- <A1>: ...
+    ```
+    oder
+    ```argdown 
+    <A1>: ...
+      -> [T1]: ...
+    ```
+  - Formulierung eines die These 
+    `T1` **angreifenden Arguments** `A1`.
+  - ```argdown-map
+    [T1]: ...
+      <- <A1>: ...
+    ```
+
+- - ```argdown 
+    [T1]: ...
+    
+    <A1>: ...
+
+    [T1]
+      <+ <A1>
+
+    ```
+  - Einführung einer Stützungsbeziehung
+    über Referenzierung bereits definierter
+    Elemente.
+  - ```argdown-map
+    [T1]: ...
+    
+    <A1>: ...
+
+    [T1]
+      <+ <A1>
+
+    ```
+
+:::
+
+
+## Vertiefte Argumentkarten mit Argdown
+
+Will man Argumente vertieft analysieren, kann man auf *vertiefte Argumentkarten* zurückgreifen. Dort haben die Argumentbeziehungen eine präzise Bedeutung und werden über semantische Relationen zwischen den Aussagen der rekonstruierten Argumente eingeführt. Vertiefte Argumentkarten setzen somit voraus, dass die Argumente bereits in ihrer Prämissen-Konklusion-Struktur rekonstruiert wurden. 
+
+### Definition der Argumentbeziehungen
+
+Die Angriffs- und Stützungsbeziehungen in vertieften Argumentkarten sind dabei folgendermaßen definiert:^[Der Argdown-Parser interpretiert die in Argdown angegebenen Stützungs- und Angriffsbeziehungen zwischen Aussagen etwas schwächer als hier definiert. Details kann man der [offiziellen Dokumentation](https://argdown.org/syntax/#relations-between-statements) entnehmen.]
+
+
+::: {.list-table tbl-colwidths="[30,30,40]"}
+- - Beschreibung der Beziehung 
+  - Definition der Beziehung
+  - Darstellung in der Argumentkarte
+- - Argument `<A1>` stützt Aussage/These `[T1]` (Begründung der Aussage/These `[T1]` durch Argument `<A1>`)
+  - Die Konklusion von `<A1>` ist bedeutungsgleich mit der Aussage/These `[T1]`.
+  - ```argdown-map
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
+    [T1]: Aussage
+      <+ <A1>: Stützendes Argument
+    ```
+
+- - Argument `<A1>` greift Aussage/These `[T1]` an (Einwand gegen die Aussage/These `[T1]` durch Argument `<A1>`)
+  - Die Konklusion von `<A1>` steht im kontradiktorischen Widerspruch zur Aussage/These `[T1]`.
+  - ```argdown-map
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
+    [T1]: Aussage
+      <- <A1>: Angreifendes Argument
+    ```
+- - Argument `<A2>` stützt Argument `<A1>` (Begründung des Begründungsteils von Argument `<A1>` durch Argument `<A2>`)
+  - Die Konklusion von `<A2>` ist bedeutungsgleich mit einer der Prämissen von Argument `<A1>`.
+  - ```argdown-map
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
+    <A1>: Argument
+      <+ <A2>: Stützendes Argument
+    ```
+- - Argument `<A2>` greift Argument `<A1>` an (Kritik am Begründungsteil von Argument `<A1>` durch Argument `<A2>`)
+  - Die Konklusion von `<A2>` steht im kontradiktorischen Widerspruch zu einer Prämisse von Argument `<A1>`.
+  - ```argdown-map
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
+    <A1>: Argument
+      <- <A2>: Angreifendes Argument
+    ```
+- - These/Aussage `[T1]` "stützt" Argument `<A1>` (Aussage/These `[T1]` ist Teil des Begründungsteils von Argument `<A1>`) 
+  - These/Aussage `[T1]` ist bedeutungsgleich mit einer der Prämissen von Argument `<A1>`.
+  - ```argdown-map
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
+    <A1>: Argument
+      <+ [T1]: Stützendes Aussage/These
+    ```
+- - Aussage/These `[T1]` "greift" Argument `<A1>` an (Aussage/These `[T1]` steht im Widerspruch zum Begründungsteil von Argument `<A1>`) 
+  - Die Aussage/These `[T1]` steht im kontradiktorischen Widerspruch zu einer der Prämissen von Argument `<A1>`.
+  - ```argdown-map
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
+    <A1>: Argument
+      <- [T1]: Angreifende Aussage/These
+    ```
+:::
+
+### Argumentrekonstruktionen in Argdown
+
+In Argdown kann die interne Prämissen-Konklusion-Struktur direkt unter der Definition der Argumente angegeben werden, wie in @fig-argdown-reko-01 illustriert. 
+
+![Interne Struktur eines Arguments in Argdown](argdown-reko-01){#fig-argdown-reko-01 width=80%}
+
+::: {.callout-important}
++ Nach dem Titel und der Beschreibung muss eine Leerzeile eingefügt werden, die die Listendarstellung von dem Titel trennt. 
++ Vor dem Titel und der Beschreibung bzw. nach der Listendarstellung muss eine Leerzeile eingefügt werden, um das Argument von anderen Elementen der Argumentkarte zu trennen.
++ Will man die Schlussschritte nicht kommentieren, kann man einfach vier Bindestriche `----` verwenden.
+::: 
+
+### Visualisierung der internen Struktur von Argumenten
+
+Werden in Argdown über die `[...]: ...`-Notation Aussagen mit Titeln versehen, werden sie in Argumentkarten über Aussagenkästen dargestellt. Diese Notation kann auch innerhalb der Listendarstellung von Argumenten verwendet werden. So kann man selbst entscheiden, wieviel der internen Struktur der Argumente in der Argumentkarte sichtbar sein soll. Im @ad-3-1 werden zum Beispiel alle Aussagen des Arguments als Aussagekästen dargestellt. Die entsprechenden Pfeile werden dann automatisch zwischen den Aussagenkästen gezeichnet.
+
+:::: {layout="[0.45, 0.55]" layout-valign="center"}
+
+:::{#ad-3-1 fig-pos="H"}
+```argdown
+
+<A1>: Argument A1
+
+(1) [P1]: Formulierung von P1
+(2) [P2]: Formulierung  von P2
+----
+(3) [K]: Formulierung der Konklusion
+
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+<A1>: Argument A1
+
+(1) [P1]: Formulierung von P1
+(2) [P2]: Formulierung  von P2
+----
+(3) [K]: Formulierung der Konklusion
+```
+:::
+
+::::
+
+### Argumentbeziehungen in vertieften Argumentkarten
+
+Gibt man in Argdown die Prämissen-Konklusion Struktur eines Arguments an, kann man die eingehenden und ausgehenden Stützungsrelationen weiterhin unterhalb der Argumentdefinition anführen (wie in @ad-4 illustriert).
+
+:::: {layout="[0.45, 0.55]" layout-valign="center"}
+
+::: {#ad-4}
+```argdown
+<A1>
+  <+ <A2>
+
+(1) Erste Prämisse
+(2) Zweite Prämisse
+-- aus 1,2 mit ... --
+(3) Konklusion
+
+
+<A2>
+
+(1) Erste Prämisse
+(2) Zweite Prämisse
+-- aus 1,2 mit ... --
+(3) Konklusion
+
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+<A1>
+  <+ <A2>
+
+```
+:::
+
+::::
+
+Sind die Argumente aber wie in @ad-4 bereits in ihrer Prämissen-Konklusion-Struktur rekonstruiert, kann und sollte man explizit angeben, auf welche Prämissen und Konklusionen sich die eingehenden und ausgehenden Stützungs- und Angriffsrelationen gemäß den Definitionen beziehen. In @ad-4 kann man bspw. dem Argdowntext nicht entnehmen, welche Prämisse von `<A1>` über `<A2>` begründet wird. 
+
+In Argdown gibt es verschiedene Möglichkeiten, wie man die Angriffs- und Stützungbeziehungen auf der Ebene der einzelnen Prämissen und Konklusionen explizit angibt. @fig-argdown-reko-02 illustriert die wichtigsten. @admap-1 ist die resultierende Argumentkarte.
+
+![Angabe der Argumentbeziehungen auf Satzebene](argdown-reko-02-concrete){#fig-argdown-reko-02 width=100% fig-pos="H"}
+
+:::{#admap-1}
+```{.argdown-map width="70%" fig-pos="H"}
+[Hauptthese]: Gott existiert.
+
+<A1>: Hauptargument für die
+Existenz Gottes.
+
+(1) [T1]: Gott ist vollkommen.
+(2) Wenn Gott vollkommen ist,
+    dann existiert Gott.
+-- aus 1,2 mit ... --
+(3) [Hauptthese]
+
+
+<A2>: Das Theodizee-Problem.
+
+(1) Wenn es vermeidbare Übel gibt,
+    dann existiert Gott nicht.
+(2) Es gibt vermeidbare Übel.
+    <- <A3>
+-- aus 1,2 mit ... --
+(3) Gott existiert nicht.
+    -> [Hauptthese]
+
+
+<A3>: Entkräftung des Arguments
+vom Theodizee-Problem.
+
+(1) Diese ist die beste aller
+    möglichen Welten.
+(2) Wenn diese die beste aller
+    möglichen Welten ist, dann
+    gibt es keine vermeidbaren Übel.
+-- aus 1,2 mit Modus Ponens --
+(3) Es gibt keine vermeidbaren Übel.
+
+
+<A4>: Stützung von A1
+
+(1) Die Lehrmeinung der Kirche ist
+    korrekt.
+(2) Wenn die Lehrmeinung der Kirche
+    korrekt ist, dann ist Gott vollkommen.
+-- aus 1,2 mit Modus Ponens --
+(3) [T1]
+```
+:::
+
+## Weitere Möglichkeiten von Argdown
+
+### Farben von Aussage- und Argumentkästen
+
+Um Knoten in der Karte einzufärben, können Tags verwendet werden. Tags werden mit einem Rautezeichen ohne Leerzeichen (z.B.: `#pro`) angegeben. Der erste Tag eines Elements bestimmt seine Farbe, weitere Tags werden ignoriert.
+
+### Kommentare
+
+Durch die Verwendung von Kommentaren können zusätzliche Informationen (z.B. Erklärungen zum Rekonstruktionsprozess, Quellenangaben und Notizen) in der Argdowndatei hinterlegt werden, ohne dass diese Informationen die Darstellung der Karte beeinflussen. Sie werden vom Argdown-Parser ignoriert. Es können sowohl einzelne als auch mehrere Zeilen zusammen als Kommentar gekennzeichnet werden:
+
+```argdown
+// Dies ist ein einzeiliger Kommentar.
+
+/* 
+  Dies ist ein mehrzeiliger Kommentar.
+  
+  Lange Kommentare können über mehrere Zeilen gehen.
+  Alles, was innerhalb der `/* ... */`-Klammerung steht, 
+  wird vom Argdown-Parser ignoriert.
+*/
+
+
+<A1>: Aussage
+  // Dies ist ein Kommentar innerhalb eines Arguments
+```
+
+Das Auskommentieren von Argdown-Elementen kann auch praktisch sein, wenn Elemente vorübergehend aus der Argumentkarte genommen werden soll. 
+
+### Gruppierung von Elementen
+
+Durch die Verwendung von Markdown-Überschriften können Elemente in der Argumentkarte gruppiert werden. Überschriften werden über Rauten (`#`) definiert, wobei die Anzahl der Rauten die Hierarchieebene der Gruppe bestimmt.^[In der Standardeinstellung werden Gruppen bis zur Hierarchieebene zwei erstellt.] Der angezeigte Text der Überschrift wird als Gruppentitel verwendet. Wichtig ist, dass zwischen den Rauten und dem Überschriftentext ein Leerzeichen steht, um Gruppen von Tags abzugrenzen.
+
+
+:::: {layout="[0.5, 0.5]" fig-pos="H" layout-valign="center"}
+
+:::{#ad-8}
+```argdown
+
+# Gruppe 1
+
+[T1]: Hauptthese
+
+## Untergruppe 1
+
+<A1>
+  +> [T1]
+
+<A2>
+  +> [T1]
+
+## Untergruppe 2
+
+<A3>
+  -> <A1>
+
+<A4>
+  -> <A2>
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+===
+
+# Gruppe 1
+
+[T1]: Hauptthese
+
+## Untergruppe 1
+
+<A1>
+  +> [T1]
+
+<A2>
+  +> [T1]
+
+## Untergruppe 2
+
+<A3>
+  -> <A1>
+
+<A4>
+  -> <A2>
+```
+:::
+
+::::
+
+
+### Konfiguration über den YAML-Header (Frontmatter) {#yaml-header}
+
+Der Argdown-Parser kann über den YAML-Header (Frontmatter) am Anfang einer Argdown-Datei konfiguriert werden. Im YAML-Header, der über drei Gleichheitszeichen (`===`) eingeleitet und beendet wird, lassen sich verschiedene Konfigurationsoptionen festlegen. Wichtig ist, dass die Konfiguration innerhalb der Gleichheitszeichen erfolgt und korrekter [YAML-Syntax](https://yaml.org/) entspricht. 
+
+Im folgenden Beispiel wird gezeigt, wie man die den Tags zugeordneten Farben explizit festlegen kann. Außerdem wird über `removeTagsFromText` konfiguriert, dass die Tags in der Argumentkarte ausgeblendet werden.^[Der Argdown-Parser besitzt viele weitere Konfigurationsmöglichkeiten, die in der offiziellen [Argdown-Dokumentation](https://argdown.org/guide/configuration.html) beschrieben sind.]
+
+Explizite **Zuordnung von Farben zu Tags**:
+
+:::: {layout="[0.5, 0.5]" fig-pos="H" layout-valign="center"}
+
+:::{#ad-5}
+```argdown
+===
+color:
+  tagColors:
+    pro: "#64b964"
+    contra: "#e05a5a"
+model:
+  removeTagsFromText: true
+===
+[T1]: Aussage #pro
+  <+ <A1>: Stützendes Argument #pro
+  <- <A2>: Angreifendes Argument #contra
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+model:
+  removeTagsFromText: true
+color:
+  tagColors:
+    pro: "#64b964"
+    contra: "#e05a5a"
+===
+[T1]: Aussage #pro
+  <+ <A1>: Stützendes Argument #pro
+  <- <A2>: Angreifendes Argument #contra
+```
+:::
+
+
+::::
+
+<!--
+**Ausblendung vergebener Tags** in der Argumentkarte:
+
+:::: {layout="[0.5, 0.5]" fig-pos="H" layout-valign="center"}
+
+:::{#ad-6}
+```argdown
+===
+model:
+  removeTagsFromText: true
+===
+[T1]: Aussage #pro
+  <+ <A1>: Stützendes Argument #pro
+  <- <A2>: Angreifendes Argument #contra
+```
+
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+model:
+  removeTagsFromText: true
+===
+[T1]: Aussage #pro
+  <+ <A1>: Stützendes Argument #pro
+  <- <A2>: Angreifendes Argument #contra
+```
+:::
+
+::::
+
+
+**Darstellung unverbundener Elemente:** In der Standardeinstellung werden Elemente der Karte, die mit keinen anderen Elementen über Argumentbeziehungen verbunden sind, nicht angezeigt. Auch das kann eine entsprechende Konfiguration angepasst werden.
+
+:::: {layout="[0.5, 0.5]" fig-pos="H" layout-valign="center"}
+:::{#ad-7}
+```argdown
+===
+selection: 
+  excludeDisconnected: false
+===
+[T1]: Unverbundene Aussage
+
+<A1>: Unverbundenes Argument
+
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+selection: 
+  excludeDisconnected: false
+===
+[T1]: Unverbundene Aussage
+
+<A1>: Unverbundenes Argument
+
+```
+:::
+
+::::
+
+-->
+
+## Anhang {.unnumbered}
+
+### VS Code Web & Firefox
+
+In Firefox kann es beim Erstellen neuer Dateien über `Neue Datei...` zu folgender Fehlermeldung kommen:
+
+![](vs-code-web-20.png){fig-align="center" width="50%"}
+
+In Abhängigkeit vom verwendeten Betriebssystem lässt sich das Problem unterschiedlich umgehen.
+
+::: {.list-table tbl-colwidths="[40,60]"}
+- - []{colspan=2} **Linux/macOS**
+- - 1. Erstellen Sie außerhalb ihres Browsers eine neue (Text)datei mit der Endung `.argdown` oder `.ad`. 
+  - 
+- - 2. Öffnen Sie VS Code Web im Browser (über <https://vscode.dev>). 
+  - 
+- - 3. Klicken Sie in der linken Seitenleiste auf das Menüsymbol (drei horizontale Striche). Klicken Sie anschließend in der geöffneten Menüleiste auf `Datei öffnen`. Anschließend öffnet sich ein Dialog, in dem Sie die erstellte Argdown-Datei auswählen und öffnen können. Sollte die gleiche Fehlermeldung erscheinen, sollten Sie dennoch über `Datei öffnen...` die Möglichkeit haben, die erstellte Datei zu öffnen.
+  - ![](vs-code-web-21-2.png)
+:::
+
+Unter Windows ist es leider etwas aufwendiger, das Problem zu umgehen, weil es nicht so einfach ist, die Dateiendungen von Dateien selbst festzulegen bzw. zu ändern.
+
+::: {.callout-note}
+## Rolle der Dateiendung für Argdown-Dateien
+Argdowndateien sind normale Textdateien. Insofern ginge auch die Endung `.txt`. Allerdings erkennt VS Code Web eine Argdowndatei (ohne weitere Konfiguration) nur über die Dateiendungen `.ad` und `.argdown`. Nur so stehen die Argdown-Funktionen der Argdown-Extension in VS Code Web zur Verfügung.
+:::
+
+Es ist allerdings auch mit wenigen Klicks in Windows möglich, die Dateiendungen selbst festzulegen.^[Details z.B. unter <https://tippsling.de/windows-11-dateityp-aendern-so-gehts-einfach/>.]
+
+1. Öffnen Sie den Windows-Datei-Explorer (z.B. über die Tastenkombination `Win + E`).
+2. Im Menü auf `Anzeigen/Einblenden` gehen und dann anschließend die Option `Dateinamenerweiterungen` aktivieren. Dadurch werden die Dateiendungen im Datei-Explorer sichtbar.
+3. Nun können Sie die Dateiendung der gewünschten Datei ändern, indem Sie die Datei auswählen, die Taste `F2` drücken und die Endung entsprechend anpassen (z.B. von `.txt` zu `.argdown` oder `.ad`).
+
+Hat man so Dateien mit der richtigen Endung versehen, erkennt VS Code Web diese als Argdown-Dateien und die Argdown-Extension steht wie gewohnt zur Verfügung. Sie können dann mit Schritt 2 von oben weiter fortfahren.

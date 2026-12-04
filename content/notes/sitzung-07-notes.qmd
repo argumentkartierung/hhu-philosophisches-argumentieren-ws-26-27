@@ -15,14 +15,13 @@ format:
 
 # Analyse des Rütsche Textes
 
-
 ## Einfache Argumentkarte zum Rütsche Text
 
 Der bisherige gemeinsame Zwischenstand der einfachen Argumentkartierung:^[Zeilenangaben beziehen sich immer auf die PDF Version des Textes von Übungsblatt 4.]
 
 ```argdown-map
 [T1 - Verbot der Erforschung]: Es gilt ein allgemeines/pauschales Verbot der Erforschung der CRISPR/Cas9-Technologie an Embryonen. (Z. 34-35) 
-    <+ <A2 Einwand>
+    <- <A2 Einwand>
 
 [T2 - Verbot der Anwendung]: Es gilt ein allgemeines/pauschales Verbot der Anwendung der CRISPR/Cas9-Technologie. 
 

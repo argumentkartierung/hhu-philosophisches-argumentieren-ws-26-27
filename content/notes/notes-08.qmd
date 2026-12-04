@@ -1,0 +1,193 @@
+---
+title: "Notizen: Sitzung 8 (04.12.2026) - Erstellung von Argumentkarten mit Argdown (1)"
+date: "2026-12-04"
+author: "Sebastian Cacean"
+organization: "Heinrich-Heine-Universität Düsseldorf"
+institute: "Institut für Philosophie"
+email: "sebastian.cacean@hhu.de"
+course: "Übung Philosophisches Argumentieren"
+term: "WS 26/27"
+lang: "de"
+format:
+  html: default
+  pdf: default 
+---
+
+
+## Aktueller Stand unserer Analyse als einfache Argumentkarte
+
+Der bisherige gemeinsame Zwischenstand der einfachen Argumentkartierung:^[Zeilenangaben beziehen sich immer auf die PDF Version des Textes von Übungsblatt 4.]
+
+### Einfache Argumentkarte
+
+Als Argdown-Text:
+
+```argdown
+[T1 - Verbot der Erforschung]: Es gilt ein allgemeines/pauschales Verbot der
+Erforschung der CRISPR/Cas9-Technologie an Embryonen. (Z. 34-35) 
+    <- <A1 Hauptargument>: Die Forschungsfreiheit hat im Kontext der CRISPR/
+    Cas9-Technologie Vorrang vor der Menschenwürde des Embryos. (Z. ca. 6-35)
+
+[T2 - Verbot der Anwendung]: Es gilt ein allgemeines/pauschales Verbot der 
+Anwendung der CRISPR/Cas9-Technologie. 
+
+
+<A2 Einwand>: Die therapeutische Anwendung von CRISPR/Cas9-Technologie ist 
+immer mit Risiken verbunden und daher verboten. Dann ist die Erforschung aber
+auch sinnlos. (Z. 36-41)
+    +> [T1 - Verbot der Erforschung]
+    +> [T2 - Verbot der Anwendung]
+    -> <A1 Hauptargument>
+    <- <A3 Entkräftung des Einwands>: Die Forschung hat gerade zum Ziel, die
+       Risiken einer Technologie abschätzbar und beherrschbar zu machen. 
+       (Z. 41-47)
+```
+
+::: {.callout-tip}
+Die Argdown-Quelltext dieser Argumentkarte ist hier leicht anders als Argdown-Quelltext der letzten Mitschrift!  
+:::
+
+### Die Rekonstruktion des Hauptarguments (`<A1 Hauptargument>`)
+
+```argdown
+
+<A1 Hauptargument>
+
+(1) Nur durch die Erforschung der CRISPR/Cas9-Technologie an frühen Embryonen
+    kann die CRISPR/Cas9-Technologie in Zukunft an menschlichen Embryonen
+    angewendet werden, um zumindest einfache, monogenetische Veranlagungen zu
+    schweren Krankheiten oder Fehlbildungen des werdenden Kindes zu verhindern.
+    // p
+(2) Wenn nur durch die Erforschung der CRISPR/Cas9-Technologie an frühen
+    Embryonen die CRISPR/Cas9-Technologie in Zukunft an menschlichen Embryonen
+    angewendet werden kann, um zumindest einfache, monogenetische Veranlagungen
+    zu schweren Krankheiten oder Fehlbildungen des werdenden Kindes zu 
+    verhindern, dann ist die Erforschung der CRISPR/Cas9-Technologie an
+    frühen Embryonen notwendig, um Antworten auf wissenschaftlich und
+    gesellschaftlich wichtige Fragestellungen zu finden.
+    // p → q
+-- aus 1,2 mit Modus Ponens --
+(3) Die Erforschung der CRISPR/Cas9-Technologie an frühen Embryonen ist
+    notwendig, um Antworten auf wissenschaftlich und gesellschaftlich
+    wichtige Fragestellungen zu finden.
+    // q
+(4) Wenn die Erforschung der CRISPR/Cas9-Technologie an frühen Embryonen
+    notwendig ist, um Antworten auf wissenschaftlich und gesellschaftlich
+    wichtige Fragestellungen zu finden, dann wiegt der Schutz der
+    Menschenwürde (im Kontext der CRISPR/Cas9-Erforschung) nicht höher
+    als die Forschungsfreiheit.
+    // q → ¬r
+-- aus 3,4 mit Modus Ponens --
+(5) Der Schutz der Menschenwürde wiegt (im Kontext der CRISPR/Cas9-Erforschung)
+    nicht höher als die Forschungsfreiheit.
+    // ¬r
+(6) Ein allgemeines/pauschales Verbot der Erforschung der
+    CRISPR/Cas9-Technologie an Embryonen gilt nur dann, wenn der Schutz
+    der Menschenwürde (im Kontext der CRISPR/Cas9-Erforschung)
+    höher wiegt als die Forschungsfreiheit.
+    // s → r
+-- aus 5,6 mit Modus Tollens --
+(7) Also: Ein allgemeines/pauschales Verbot der Erforschung der
+    CRISPR/Cas9-Technologie an Embryonen gilt nicht.
+    // ¬s
+```
+
+Zuordnungsliste:
+
++ `p`: Nur durch die Erforschung der CRISPR/Cas9-Technologie an frühen Embryonen kann die CRISPR/Cas9-Technologie in Zukunft an menschlichen Embryonen angewendet werden, um zumindest einfache, monogenetische Veranlagungen zu schweren Krankheiten oder Fehlbildungen des werdenden Kindes zu verhindern.
++ `q`: Die Erforschung der CRISPR/Cas9-Technologie an frühen Embryonen ist
+    notwendig, um Antworten auf wissenschaftlich und gesellschaftlich
+    wichtige Fragestellungen zu finden.
++ `r`: Der Schutz der Menschenwürde wiegt (im Kontext der CRISPR/Cas9-Erforschung)
+    höher als die Forschungsfreiheit.
++ `s`: Ein gilt allgemeines/pauschales Verbot der Erforschung der CRISPR/Cas9-Technologie an Embryonen.
+
+## Rekonstruktion von `<A2>` und `<A3>` (Übungsblatt 7)
+
+
+### Ausgangspunkt
+
+**Verständnisfragen:**
+
+1. Gibt es im Text für `[T1]` und `[T2]` unabhängige Argumente oder sind es immer Argumente für/gegen beides zusammen?
+    + Geht es nicht eigentlich um Forschung? (zumindest in den Zeilen 1-36)
+2. Auf was genau zielt `<A2>` ab? Geht `<A2>` gegen `<A1>` oder für `<T1>` oder für `[T2]`?
+    + Das Argument soll auch das Verbot der Anwendung zum therap. Zweck begründen (`[T2]`) Das ist aber nur der erste Teil von `<A2>`.
+
+
+### Rekonstruktionen
+
+```argdown
+[T1 - Verbot der Erforschung]: Es gilt ein allgemeines/pauschales Verbot der
+Erforschung der CRISPR/Cas9-Technologie an Embryonen. (Z. 34-35) 
+    <- <A1 Hauptargument>: Die Forschungsfreiheit hat im Kontext der CRISPR/
+    Cas9-Technologie Vorrang vor der Menschenwürde des Embryos. (Z. ca. 6-35)
+
+[T2 - Verbot der Anwendung]: Es gilt ein allgemeines/pauschales Verbot der 
+Anwendung der CRISPR/Cas9-Technologie. 
+
+
+<A2 Einwand>: Die therapeutische Anwendung von CRISPR/Cas9-Technologie ist 
+immer mit Risiken verbunden und daher verboten. Dann ist die Erforschung aber
+auch sinnlos. (Z. 36-41)
+    +> [T1 - Verbot der Erforschung]
+    +> [T2 - Verbot der Anwendung]
+    -> <A1 Hauptargument>
+    <- <A3 Entkräftung des Einwands>: Die Forschung hat gerade zum Ziel, die
+       Risiken einer Technologie abschätzbar und beherrschbar zu machen. 
+       (Z. 41-47)
+
+
+
+<A1 Hauptargument>
+
+(1) Nur durch die Erforschung der CRISPR/Cas9-Technologie an frühen Embryonen
+    kann die CRISPR/Cas9-Technologie in Zukunft an menschlichen Embryonen
+    angewendet werden, um zumindest einfache, monogenetische Veranlagungen zu
+    schweren Krankheiten oder Fehlbildungen des werdenden Kindes zu verhindern.
+    // p
+(2) Wenn nur durch die Erforschung der CRISPR/Cas9-Technologie an frühen
+    Embryonen die CRISPR/Cas9-Technologie in Zukunft an menschlichen Embryonen
+    angewendet werden kann, um zumindest einfache, monogenetische Veranlagungen
+    zu schweren Krankheiten oder Fehlbildungen des werdenden Kindes zu 
+    verhindern, dann ist die Erforschung der CRISPR/Cas9-Technologie an
+    frühen Embryonen notwendig, um Antworten auf wissenschaftlich und
+    gesellschaftlich wichtige Fragestellungen zu finden.
+    // p → q
+-- aus 1,2 mit Modus Ponens --
+(3) Die Erforschung der CRISPR/Cas9-Technologie an frühen Embryonen ist
+    notwendig, um Antworten auf wissenschaftlich und gesellschaftlich
+    wichtige Fragestellungen zu finden.
+    // q
+(4) Wenn die Erforschung der CRISPR/Cas9-Technologie an frühen Embryonen
+    notwendig ist, um Antworten auf wissenschaftlich und gesellschaftlich
+    wichtige Fragestellungen zu finden, dann wiegt der Schutz der
+    Menschenwürde (im Kontext der CRISPR/Cas9-Erforschung) nicht höher
+    als die Forschungsfreiheit.
+    // q → ¬r
+-- aus 3,4 mit Modus Ponens --
+(5) Der Schutz der Menschenwürde wiegt (im Kontext der CRISPR/Cas9-Erforschung)
+    nicht höher als die Forschungsfreiheit.
+    // ¬r
+(6) Ein allgemeines/pauschales Verbot der Erforschung der
+    CRISPR/Cas9-Technologie an Embryonen gilt nur dann, wenn der Schutz
+    der Menschenwürde (im Kontext der CRISPR/Cas9-Erforschung)
+    höher wiegt als die Forschungsfreiheit.
+    // s → r
+-- aus 5,6 mit Modus Tollens --
+(7) Also: Ein allgemeines/pauschales Verbot der Erforschung der
+    CRISPR/Cas9-Technologie an Embryonen gilt nicht.
+    // ¬s
+    -> [T1 - Verbot der Erforschung]
+
+
+`<A2 Einwand>`: Die therapeutische Anwendung von CRISPR/Cas9-Technologie ist 
+immer mit Risiken verbunden und daher verboten. Dann ist die Erforschung aber 
+auch sinnlos. (Z. 36-41)
+
+
+`<A3 Entkräftung des Einwands>`:  Die Forschung hat gerade zum Ziel, die
+Risiken einer Technologie abschätzbar und beherrschbar zu machen. (Z. 41-47)
+
+
+```

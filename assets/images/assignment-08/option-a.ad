@@ -1,0 +1,27 @@
+<A1>: Erstes Argument
+
+(1) [T1]: p
+(3) q
+----
+(4) r
+
+
+<A2>: Zweites Argument
+
+(1) s
+(2) t
+----
+(3) u
+  -> [T1]
+
+
+<A3>: Drittes Argument
+
+(1) [T2]: v
+(2) [T3]: w
+----
+(3) x
+  -> [T1]
+        
+    
+

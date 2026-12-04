@@ -1,0 +1,282 @@
+---
+title: "Sitzung 8: Erstellung von Argumentkarten mit Argdown (1)"
+date: "2026-12-04"
+author: "Sebastian Cacean"
+organization: "Heinrich-Heine-Universität Düsseldorf"
+institute: "Institut für Philosophie"
+email: "sebastian.cacean@hhu.de"
+course: "Übung Philosophisches Argumentieren"
+term: "WS 26/27"
+lang: "de"
+format:
+  revealjs:
+    theme: [default, ../../assets/styles/slides.scss]
+    slide-number: true
+    preview-links: auto
+---
+
+## Programm für die heutige Sitzung
+
+1. Einführung in Argdown & Argumentrekonstruktionen des Rütsche-Textes
+
+<!--
+1. Einfache Argumentkarte: Aktuellen Stand zeigen
+  + Parallel slides: Argdowneinführung zu einfachen Argumentkarten
+  + Hauptargument kurz anzeigen
+2. Skizzierung weiter fortführen
+  + vlt. Farben aufgreifen
+3. Gemeinsame Besprechung der Rekonstruktionen
+  + Verständnisfragen noch einmal aufgreifen
+  + ausgehen von einer studentischen Reko oder Lückereko oder from the scratch?
+  + Parallel: Argdowneinführung zu Rekonstruktionen
+-->
+
+
+# Erstellung von Argumentkarten mit Argdown
+
+## Argdown 
+
+[Argdown](https://argdown.org/) ist eine [Markdown](https://daringfireball.net/projects/markdown/)-inspirierte Syntax, um die interne Struktur von Argumenten und deren Beziehungen anzugeben.
+
+::: {.callout-note}
+## Die Grundideen von Argdown
++ Argumente und deren Beziehungen werden in einfachen Textdateien gemäß festgelegten Syntaxregeln beschrieben.
++ Die Argdown-Syntax kann von Programmen gelesen werden, um daraus zum Beispiel automatisch Argumentkarten zu erstellen.
+:::
+
+## Definition von Aussagen und Argumenten
+
+![](../argdown-guide/argdown-reko-00.png)
+
+:::{.callout-important}
++ Argumentkästen werden über die `<...>: ...` Syntax erstellt.
++ Aussagekästen werden über die `[...]: ...` Syntax erstellt.
+:::
+
+## Einfache Argumentkarten mit Argdown
+
+:::: {layout="[0.45, 0.55]" layout-valign="center"}
+
+:::{#ad-1}
+```argdown
+===
+webComponent:
+  withoutHeader: true
+===
+[T1]: Formulierung der 
+Hauptthese 
+  <+ <A1>: Formulierung des
+     stützenden Arguments
+  <- <A2>: Formulierung des
+     Einwands gegen die Hauptthese
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+===
+[T1]: Formulierung der 
+Hauptthese 
+  <+ <A1>: Formulierung des
+     stützenden Arguments
+  <- <A2>: Formulierung des
+     Einwands gegen die Hauptthese
+```
+:::
+
+::::
+
+## Einfache Argumentkarten mit Argdown
+
+::: {.callout-important}
++ Angriffs- und Stützungsbeziehungen werden durch die Verwendung angedeuteter Pfeile definiert: 
+  + Mit `->` (bzw. `<-`) wird ein Angriff und 
+  + mit `+>` (bzw. `<+`) eine Stützung ausgedrückt.
++ Die **Einrückung** gibt an, auf welche Elemente sich die angegebenen Argumentbeziehungen beziehen. 
+  + Diese Einrückungen können durch Leerzeichen oder Tabs erzeugt werden. 
+:::
+
+## Komplexe einfache Argumentkarten mit Argdown
+
+Verschachtelte Einrückungen können verwendet werden, um komplexere Argumentstrukturen zu beschreiben:
+
+:::: {layout="[0.45, 0.55]" layout-valign="center"}
+
+:::{#ad-2}
+```argdown
+===
+webComponent:
+  withoutHeader: true
+===
+[T1]: Formulierung der 
+Hauptthese 
+  <+ <A1>: Formulierung des
+     stützenden Arguments
+  <- <A2>: Formulierung des
+     Einwands gegen die Hauptthese
+    <- <A3>: Formulierung des
+    entkräftenden Arguments
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+===
+[T1]: Formulierung der 
+Hauptthese 
+  <+ <A1>: Formulierung des
+     stützenden Arguments
+  <- <A2>: Formulierung des
+     Einwands gegen die Hauptthese
+    <- <A3>: Formulierung des
+    entkräftenden Arguments
+```
+:::
+
+::::
+
+## Referenzierungen von Aussagen und Argumenten
+
++ Der Doppelpunkt hinter den Klammern signalisiert, dass eine Aussage bzw. ein Argument neu definiert wird. 
++ Ein bereits definiertes Element kann aber auch über seinen Titel bzw. Namen referenziert werden, indem man die Klammern mit dem entsprechenden Titel bzw. Namen ohne Doppelpunkt verwendet.
+
+## Referenzierungen von Aussagen und Argumenten
+
+:::: {layout="[0.45, 0.55]" layout-valign="center"}
+
+:::{#ad-3 fig-pos="H"}
+```argdown
+===
+webComponent:
+  withoutHeader: true
+===
+[T1]: Formulierung der Hauptthese 
+
+<A1>: Formulierung des stützenden
+Arguments
+
+<A2>: Formulierung des Einwands 
+gegen die Hauptthese
+
+<A3>: Formulierung des 
+entkräftenden Arguments
+
+[T1]
+  <+ <A1>
+  <- <A2>
+
+<A2>
+  <- <A3>
+```
+:::
+
+:::{#secondcol}
+```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+===
+[T1]: Formulierung der Hauptthese 
+
+<A1>: Formulierung des stützenden
+Arguments
+
+<A2>: Formulierung des Einwands 
+gegen die Hauptthese
+
+<A3>: Formulierung des 
+entkräftenden Arguments
+
+[T1]
+  <+ <A1>
+  <- <A2>
+
+<A2>
+  <- <A3>
+```
+:::
+
+::::
+
+
+## Hermeneutische Schleife: Der Rekonstruktionsprozess
+
+![Rekonstruktionsprozess](../../assets/images/hermeneutical_loop_03.png)
+
+
+## Argumentrekonstruktionen in Argdown
+
+In Argdown kann die interne Prämissen-Konklusion-Struktur direkt unter der Definition der Argumente angegeben werden, wie in @fig-argdown-reko-01 illustriert. 
+
+![Interne Struktur eines Arguments in Argdown](../argdown-guide/argdown-reko-01){#fig-argdown-reko-01 width=80%}
+
+## Argumentrekonstruktionen in Argdown
+
+::: {.callout-important}
++ Nach dem Titel und der Beschreibung muss eine Leerzeile eingefügt werden, die die Listendarstellung von dem Titel trennt. 
++ Vor dem Titel und der Beschreibung bzw. nach der Listendarstellung muss eine Leerzeile eingefügt werden, um das Argument von anderen Elementen der Argumentkarte zu trennen.
++ Will man die Schlussschritte nicht kommentieren, kann man einfach vier Bindestriche `----` verwenden.
+::: 
+
+
+## Stützung und Angriff in vertieften Argumentkarten
+
+![Angabe der Argumentbeziehungen auf Satzebene](../argdown-guide/argdown-reko-02-concrete){#fig-argdown-reko-02 width=100% fig-pos="H"}
+
+## Stützung und Angriff in vertieften Argumentkarten
+
+
+:::{#admap-1}
+```{.argdown-map width="70%" fig-pos="H"}
+[Hauptthese]: Gott existiert.
+
+<A1>: Hauptargument für die
+Existenz Gottes.
+
+(1) [T1]: Gott ist vollkommen.
+(2) Wenn Gott vollkommen ist,
+    dann existiert Gott.
+-- aus 1,2 mit ... --
+(3) [Hauptthese]
+
+
+<A2>: Das Theodizee-Problem.
+
+(1) Wenn es vermeidbare Übel gibt,
+    dann existiert Gott nicht.
+(2) Es gibt vermeidbare Übel.
+    <- <A3>
+-- aus 1,2 mit ... --
+(3) Gott existiert nicht.
+    -> [Hauptthese]
+
+
+<A3>: Entkräftung des Arguments
+vom Theodizee-Problem.
+
+(1) Diese ist die beste aller
+    möglichen Welten.
+(2) Wenn diese die beste aller
+    möglichen Welten ist, dann
+    gibt es keine vermeidbaren Übel.
+-- aus 1,2 mit Modus Ponens --
+(3) Es gibt keine vermeidbaren Übel.
+
+
+<A4>: Stützung von A1
+
+(1) Die Lehrmeinung der Kirche ist
+    korrekt.
+(2) Wenn die Lehrmeinung der Kirche
+    korrekt ist, dann ist Gott vollkommen.
+-- aus 1,2 mit Modus Ponens --
+(3) [T1]
+```
+:::
+

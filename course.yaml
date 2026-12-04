@@ -39,6 +39,13 @@ artifacts:
     file: "content/handout-schlussmuster-definitionen.qmd"
     overwrite: never
     output_formats: [website, pdf]
+  - id: argdown-guide
+    file: "content/argdown-guide/argdown-guide.qmd"
+    type: handout
+    title: "Argdown Guide"
+    overwrite: never
+    output_formats: [website, pdf]
+  
 
 modules:
   - id: sitzung-01
@@ -312,7 +319,7 @@ modules:
     type: lecture
     title: "Sitzung 8"
     date: 2026-12-04
-    subtitle: "Erstellung von Argumentkarten mit Argdown"
+    subtitle: "Erstellung von Argumentkarten mit Argdown (1)"
     description: |
       Es gibt verschiedene Möglichkeiten Argumentkarten zu erstellen. [Argdown](https://argdown.org/) ist eine einfache Syntax um Argumentkarten (samt Argumentrekonstruktionen) zu erstellen. In dieser Sitzung machen wir uns mit Argdown vertraut.
 
@@ -326,24 +333,24 @@ modules:
       - id: folien-sitzung-08
         type: slides
         output_formats: [revealjs, pdf]
-        enabled: false
+        # enabled: false
         # status: draft
         # visibility: hidden
-        # overwrite: never
+        overwrite: never
       - id: notes-08
         type: notes
         output_formats: [website, pdf]
-        enabled: false
+        # enabled: false
         # status: draft
         # visibility: hidden
-        # overwrite: never
+        overwrite: never
       - id: assignment-08
         type: assignment
         output_formats: [website, pdf]
-        enabled: false
+        # enabled: false
         # status: draft
         # visibility: hidden
-        # overwrite: never
+        overwrite: never
   - id: sitzung-09
     type: lecture
     title: "Sitzung 9"
