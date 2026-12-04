@@ -21,7 +21,7 @@ Beantworten Sie die Multiple-Choice-Frage auf Moodle zu Argdown: <https://moodle
 
 ## Aufgabe 2 (4 Punkte/ 2 Punkte je Rekonstruktion)
 
-Rekonstruieren Sie die in der Rütsche-Argumentkarte identifizierten Argumente `<x>` und `<y>` als deduktiv gültige Argumente in der erweiterten Standarddarstellung.
+Rekonstruieren Sie die in der Rütsche-Argumentkarte identifizierten Argumente `<A4>` und `<A5>` als deduktiv gültige Argumente in der erweiterten Standarddarstellung.
 
 ::: {.callout-tip}
 + Beachten Sie dafür den aktuellen Stand unserer Analyse in der Mitschrift der 8. Sitzung.

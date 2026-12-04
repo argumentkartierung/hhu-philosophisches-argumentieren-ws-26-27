@@ -7,8 +7,11 @@ email: "sebastian.cacean@hhu.de"
 course: "Übung Philosophisches Argumentieren"
 term: "WS 26/27"
 lang: "de"
+# filters:
+#   - ../../_filters/argdown-sandbox-link-enhanced.lua
 format:
   html: default
+    # css: ../../_filters/argdown-sandbox-styles.css
   pdf: 
     number-sections: true
     include-in-header:
