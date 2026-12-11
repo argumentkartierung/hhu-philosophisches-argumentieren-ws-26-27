@@ -120,8 +120,14 @@ website:
 
 
 
-        - text: "Sitzung 9"
+        - section: "Sitzung 9"
           href: content/modules/sitzung-09.qmd
+          contents:
+            - text: "Notizen"
+              href: "content/notes/notes-09.qmd"
+            - text: "\u00dcbungsblatt"
+              href: "content/assignments/assignment-09.qmd"
+
 
 
 

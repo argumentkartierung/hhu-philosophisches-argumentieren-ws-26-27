@@ -1,6 +1,6 @@
 ---
 title: "Sitzung 9 (11.12.2026)"
-subtitle: "Rekonstruktion von Argumenten mit allgemeinen Prinzipien, Teil 1 (online)" 
+subtitle: "Erstellung von Argumentkarten mit Argdown (2)" 
 date: "2026-12-11"
 status: "published"
 lang: "de"
@@ -10,13 +10,11 @@ format:
 
 ## {{< fa circle-info >}} Überblick
 
-In dieser Sitzung führen wir die prädikatenlogische Formalisierung von Sätzen ein und besprechen, für welche Fälle sie sinnvoll und notwendig ist.
+Es gibt verschiedene Möglichkeiten Argumentkarten zu erstellen. [Argdown](https://argdown.org/) ist eine einfache Syntax um Argumentkarten (samt Argumentrekonstruktionen) zu erstellen. In dieser Sitzung machen wir uns mit Argdown vertraut.
 
-Zentrale Fragen:
+Zentrale Frage:
 
-+ Kann man immer den Modus Ponens verwenden? 
-+ Wie können Argumente mit Hilfe von allgemeinen Prinzipien rekonstruiert werden?
-+ Was ist die allquantifizierte Subjunktion und was unterscheidet sie von der Subjunktion der Aussagenlogik?
++ Wie kann man VS Code verwenden, um Argdown-basierte Argumentkarten zu erstellen?
 
 ::: {.callout-important}
 Diese Sitzung findet als reine Onlinesitzung statt.
@@ -42,6 +40,23 @@ Diese Sitzung findet als reine Onlinesitzung statt.
 
 TODO: Add content.
 -->
+
+
+
+## {{< fa folder-open >}} Materialien
+
+
+
+
+- **Notizen**: [{{< fa link >}}](../notes/notes-09.html) | [{{< fa file-pdf >}}](../notes/notes-09.pdf)
+
+
+
+
+
+- **Übungsblatt**: [{{< fa link >}}](../assignments/assignment-09.html) | [{{< fa file-pdf >}}](../assignments/assignment-09.pdf)
+
+
 
 
 

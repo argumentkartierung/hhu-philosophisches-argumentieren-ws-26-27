@@ -12,10 +12,9 @@ format:
 
 Es gibt verschiedene Möglichkeiten Argumentkarten zu erstellen. [Argdown](https://argdown.org/) ist eine einfache Syntax um Argumentkarten (samt Argumentrekonstruktionen) zu erstellen. In dieser Sitzung machen wir uns mit Argdown vertraut.
 
-Zentrale Fragen:
+Zentrale Frage:
 
 + Wie kann man mit Argdown einfache und vertiefte Argumentkarten erstellen?
-+ Wie kann man VS Code verwenden, um Argdown-basierte Argumentkarten zu erstellen?
 
 
 

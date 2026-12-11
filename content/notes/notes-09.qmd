@@ -1,0 +1,34 @@
+---
+title: "Notizen: Sitzung 9 (11.12.2026) - Erstellung von Argumentkarten mit Argdown (2)"
+date: "2026-12-11"
+author: "Sebastian Cacean"
+organization: "Heinrich-Heine-Universität Düsseldorf"
+institute: "Institut für Philosophie"
+email: "sebastian.cacean@hhu.de"
+course: "Übung Philosophisches Argumentieren"
+term: "WS 26/27"
+lang: "de"
+format:
+  html: default
+  pdf: default 
+---
+
+## Rekonstruktion weiterer Argumente des Rütsche-Textes (Übungsblatt 8)
+
+Aktueller Stand der Rekonstruktion (vor Sitzung 9): [Notizen zu Sitzung 8](notes-08.qmd)
+
+### Rekonstruktion von `<A4>` (Übungsblatt 8)
+
+...
+
+### Rekonstruktion von `<A5>` (Übungsblatt 8)
+
+...
+
+### Anbindung des Sinnlosigkeitsarguments (Übungsblatt 7)
+
+...
+
+### Rekonstruktion von `<A3>` (Übungsblatt 7)
+
+... 

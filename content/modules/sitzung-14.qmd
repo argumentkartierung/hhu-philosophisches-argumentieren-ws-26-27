@@ -1,6 +1,6 @@
 ---
 title: "Sitzung 14 (29.01.2027)"
-subtitle: "TBD  (online)" 
+subtitle: "Normative Argumente" 
 date: "2027-01-29"
 status: "published"
 lang: "de"
@@ -10,7 +10,13 @@ format:
 
 ## {{< fa circle-info >}} Überblick
 
-Zu diesem Zeitpunkt steht noch nicht fest, was wir in dieser Sitzung konkret machen.
+In dieser Sitzung beschäftigen wir uns mit Spezifika normativer Argumente 
+
+Zentrale Fragen:
+
++ Wie unterschieden sich deskriptive und normative Aussagen?
++ Welche unterschiedlichen Arten des “Sollens” gibt es?
++ Wie rekonstruiert man normative Argumente?
 
 ::: {.callout-important}
 Diese Sitzung findet als reine Onlinesitzung statt.

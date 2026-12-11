@@ -1,6 +1,6 @@
 ---
 title: "Sitzung 10 (18.12.2026)"
-subtitle: "Rekonstruktion von Argumenten mit allgemeinen Prinzipien, Teil 2" 
+subtitle: "Rekonstruktion von Argumenten mit allgemeinen Prinzipien, Teil 1 (online)" 
 date: "2026-12-18"
 status: "published"
 lang: "de"
@@ -10,12 +10,13 @@ format:
 
 ## {{< fa circle-info >}} Überblick
 
-In dieser Sitzung führen wir die prädikatenlogische Rekonstruktion von Argumente fort.
+In dieser Sitzung führen wir die prädikatenlogische Formalisierung von Sätzen ein und besprechen, für welche Fälle sie sinnvoll und notwendig ist.
 
 Zentrale Fragen:
 
-+ Was sind die wichtigsten prädikatenlogischen Schlussmuster?
-+ Wann bzw. warum sollten Argumente mit Hilfe von allgemeinen Prinzipien rekonstruiert werden?
++ Kann man immer den Modus Ponens verwenden? 
++ Wie können Argumente mit Hilfe von allgemeinen Prinzipien rekonstruiert werden?
++ Was ist die allquantifizierte Subjunktion und was unterscheidet sie von der Subjunktion der Aussagenlogik?
 
 
 

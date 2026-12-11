@@ -1,6 +1,6 @@
 ---
 title: "Sitzung 11 (08.01.2027)"
-subtitle: "Annahmewiderlegung und Annahmebeseitigung" 
+subtitle: "Rekonstruktion von Argumenten mit allgemeinen Prinzipien, Teil 2" 
 date: "2027-01-08"
 status: "published"
 lang: "de"
@@ -10,7 +10,12 @@ format:
 
 ## {{< fa circle-info >}} Überblick
 
-In dieser Sitzung beschäftigen wir uns mit Annahmewiderlegung und -beseitigung als typische Schlussmuster in der Philosophie.
+In dieser Sitzung führen wir die prädikatenlogische Rekonstruktion von Argumente fort.
+
+Zentrale Fragen:
+
++ Was sind die wichtigsten prädikatenlogischen Schlussmuster?
++ Wann bzw. warum sollten Argumente mit Hilfe von allgemeinen Prinzipien rekonstruiert werden?
 
 
 
