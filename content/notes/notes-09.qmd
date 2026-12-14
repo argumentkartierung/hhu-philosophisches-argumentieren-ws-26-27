@@ -17,18 +17,137 @@ format:
 
 Aktueller Stand der Rekonstruktion (vor Sitzung 9): [Notizen zu Sitzung 8](notes-08.qmd)
 
-### Rekonstruktion von `<A4>` (Übungsblatt 8)
+### Rekonstruktion von `<A4 Argument der schiefen Ebene>` (Übungsblatt 8)
 
-...
+Folgender Rekonstruktionsvorschlag
 
-### Rekonstruktion von `<A5>` (Übungsblatt 8)
+```argdown
+(1) Gentechnologische Eingriffe im pränatalen Stadium
+    werden mittelfristig möglicherweise zu genetischem
+    Enhancement führen.
+    // p
+(2) Wenn gentechnologische Eingriffe im pränatalen Stadium
+    mittelfristig möglicherweise zu genetischem Enhancement
+    führen, sollten sie allgemein verboten werden, da sie
+    die gesellschaftlichen Werte Freiheit und Gleichheit
+    gefährden.
+    // p → q
+-- aus 1,2 mit Modus Ponens --
+(3) Gentechnologische Eingriffe im pränatalen Stadium
+    sollten allgemein verboten werden, da sie die
+    gesellschaftlichen Werte Freiheit und Gleichheit
+    gefährden.
+    // q
+``` 
 
-...
+Lässt sich dieser Rekonstruktionsvorschlag noch verbessern? Gibt es Probleme? 
+
+Checkliste (siehe auch Folien zu den Rekonstruktionsprinzipien, insbesondere [Folie 12](https://argumentkartierung.de/hhu-philosophisches-argumentieren-ws-26-27/content/slides/sitzung-07-slides.html#/hermeneutische-schleife-der-rekonstruktionsprozess)):
+
+- Ist das Argument schon deduktiv gültig? Sind die Formalisierungen korrekt? Ist die Schlussregel korrekt angewendet?: 
+    + Das Argument ist in dieser Form deduktiv gültig.
+- Werden damit die Verständnisfragen beantwortet bzw. werden die Hypothesen über Argumentbeziehungen überprüft? D.h. werden die in der einfachen Argumentkarte dargestellten Argumentbeziehungen durch die Rekonstruktion bestätigt oder widerlegt? Wenn nicht, kann die Rekonstruktion entsprechend angepasst werden?:
+    + In der Konklusion wird selbst eine Begründungsbeziehung ausgedrückt (ausgedrückt durch das "da"). Besser wäre es, diese Begründung explizit als eigene Prämisse zu formulieren und die Konklusion ohne das "da" zu schreiben. Eine mögliche **Rekonstruktionsidee** wäre: "Weil genetisches Enhancement die gesellschaftlichen Werte Freiheit und Gleichheit gefährdet, sollte genetisches Enhancement allgemein verboten werden."
+    + Wenn man dann den Wortlaut der Konklusion und der These `[T2]` angleicht, ist die Stützungsbeziehung zwischen `<A4>` und `[T2]` klar erkennbar.
+
+*Weitere Beoachtungen:* 
+
++ Das "möglicherweise" in der ersten Prämissen ist wahrscheinlich zu schwach formuliert: Gerade die zweite Prämisse ist wahrscheinlich nur dann plausibel, wenn die beschriebene Folge zwangsläufig oder zumindest sehr wahrscheinlich eintritt (Prinzip der epistemischen Stärke). 
++ Wir sollten weiterhin von der spezifischen Technologie reden (CRISPR/Cas9), anstatt allgemein von gentechnologischen Eingriffen zu sprechen. Außerdem ist die Differenzierung zwischen der therapeutischen Verwendung (Heilung monogenetischer Krankheiten) und dem Enhancement-Einsatz zentral für das Argument.
+
+Überarbeiteter Vorschlag für die Rekonstruktion von `<A4>`:
+
+
+```argdown
+(1) Die therapeutische Anwendung der CRISPR/Cas9-Technologie
+    wird mittelfristig zwangsläufig zu genetischem
+    Enhancement führen.
+    // p
+(2) Genetisches Enhancement gefährdet die gesellschaftlichen 
+    Werte Freiheit und Gleichheit.
+    // q
+(3) Wenn genetisches Enhancement die gesellschaftlichen
+    Werte Freiheit und Gleichheit gefährdet, sollte
+    genetisches Enhancement allgemein verboten werden.
+    // q → r
+-- aus 2,3 mit Modus Ponens --
+(4) Genetisches Enhancement sollte allgemein verboten werden.
+    // r
+(5) Wenn die therapeutische Anwendung der 
+    CRISPR/Cas9-Technologie  mittelfristig zwangsläufig zu
+    genetischem Enhancement führt und 
+    genetisches Enhancement allgemein verboten 
+    werden sollte, gilt ein allgemeines/pauschales Verbot
+    der Anwendung der CRISPR/Cas9-Technologie. 
+    // p & r → s
+-- aus 1,4,5 mit Konjunktionseinführung und Modus Ponens --
+(3) [T2 - Verbot der Anwendung]: Es gilt ein 
+    allgemeines/pauschales Verbot der Anwendung der
+    CRISPR/Cas9-Technologie. 
+    // s
+``` 
+
+
+### Rekonstruktion von `<A5 Staatliche Regulierung>` (Übungsblatt 8)
+
+Folgender Rekonstruktionsvorschlag
+
+```argdown
+(1) Gesellschaft und Staat haben, wie bei allen
+    potenziell gefährlichen Technologien es in der Hand,
+    Missbrauch konsequent zu verhindern und zu
+    sanktionieren
+    // p
+(2) Wenn Gesellschaft und Staat, wie bei allen potenziell
+    gefährlichen Technologien es in der Hand haben, Missbrauch
+    konsequent zu verhindern und zu sanktionieren, dann geht
+    es nicht an, unter Verweis auf die abstrakte Gefahr einer
+    schiefen Ebene neue Technologien anstelle von differenzierten
+    Regulierungen pauschal zu verbieten.
+    // p → q
+-- aus 1,2 mit Modus Ponens --
+(3) Es geht nicht an, unter Verweis auf die abstrakte Gefahr
+    einer schiefen Ebene neue Technologien anstelle von
+    differenzierten Regulierungen pauschal zu verbieten.
+    // q
+``` 
+
+Lässt sich dieser Rekonstruktionsvorschlag noch verbessern? Gibt es Probleme? 
+
+Checkliste (siehe auch Folien zu den Rekonstruktionsprinzipien, insbesondere [Folie 12](https://argumentkartierung.de/hhu-philosophisches-argumentieren-ws-26-27/content/slides/sitzung-07-slides.html#/hermeneutische-schleife-der-rekonstruktionsprozess)):
+
+- Ist das Argument schon deduktiv gültig? Sind die Formalisierungen korrekt? Ist die Schlussregel korrekt angewendet?
+    + In dieser Form ist das Argument deduktiv gültig.
+- Werden damit die Verständnisfragen beantwortet bzw. werden die Hypothesen über Argumentbeziehungen überprüft? D.h. werden die in der einfachen Argumentkarte dargestellten Argumentbeziehungen durch die Rekonstruktion bestätigt oder widerlegt? Wenn nicht, kann die Rekonstruktion entsprechend angepasst werden?
+    + In unserer einfachen Argumentkarte ist `<A5>` ein Einwand gegen `<A4>`. Das wird durch die Rekonstruktion allerdings nicht bestätigt, da nicht klar ist, ob die Konklusion von `<A5>` in einem kontradiktorischen Verhältnis zu einer der Prämissen von `<A4>` steht. Die Konklusion scheint eher in einem kontradiktorischen Widerspruch zum Forschungsverbot (`[T1 - Verbot der Erforschung]`) zu stehen.
+    + Inhaltlich scheint doch aber klar zu sein, worauf `<A5>` abzielt: Es wird begründet, dass (durch Regulierungsmöglichkeiten) es nicht zwangsläufig zu genetischen Enhancement kommen wird. `<A5>` wird also auf die erste Prämisse von `<A4>` abzielen.
+
+Überarbeiteter Vorschlag für die Rekonstruktion von `<A5>`:
+
+```argdown
+(1) Gesellschaft und Staat haben, wie bei allen
+    potenziell gefährlichen Technologien es in der Hand,
+    Missbrauch konsequent zu verhindern und zu
+    sanktionieren
+    // t
+(2) Wenn Gesellschaft und Staat, wie bei allen potenziell
+    gefährlichen Technologien es in der Hand haben, Missbrauch
+    konsequent zu verhindern und zu sanktionieren, dann 
+    ist nicht der Fall, dass die therapeutische Anwendung
+    der CRISPR/Cas9-Technologie mittelfristig zwangsläufig
+    zu genetischem Enhancement führen wird.
+    // t → ¬p
+-- aus 1,2 mit Modus Ponens --
+(3) Es ist nicht der Fall, dass die therapeutische Anwendung
+    der CRISPR/Cas9-Technologie mittelfristig zwangsläufig
+    zu genetischem Enhancement führen wird.
+    // ¬p
+``` 
 
 ### Anbindung des Sinnlosigkeitsarguments (Übungsblatt 7)
 
-...
+... (weiterhin offen)
 
 ### Rekonstruktion von `<A3>` (Übungsblatt 7)
 
-... 
+... (weiterhin offen)

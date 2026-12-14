@@ -8,6 +8,7 @@ email: "sebastian.cacean@hhu.de"
 course: "Übung Philosophisches Argumentieren"
 term: "WS 26/27"
 lang: "de"
+
 format:
   html: default
   pdf: default 
@@ -17,7 +18,174 @@ format:
 
 ## Aufgabe 1 (2 Punkte)
 
-Beantworten Sie die Multiple-Choice-Frage auf Moodle zu Argdown: <https://moodle.phil.hhu.de/mod/quiz/view.php?id=124668>
+Beantworten Sie die folgende Multiple-Choice-Frage zu Argdown auf Moodle: <https://moodle.phil.hhu.de/mod/quiz/view.php?id=124668>
+
+
+Welche der unteren Argdown-Quelltexte führen zur folgenden Argumentkarte:
+
+![Argumentkarte](../../assets/images/assignment-08/images/option-a.png)
+
+::: {.callout-tip} 
+## Hinweise
+
++ Mehrere Antwortmöglichkeiten können korrekt sein!
++ In den schematischen Argumentrekonstruktionen werden Platzhalter für die Prämissen und Konklusionen verwendet. Sie sollen sich keine Gedanken darüber machen, ob zwischen den einzelnen Aussagen wirklich die semantischen Beziehungen bestehen, die bzgl. der explizit angegebenen Argumentbeziehungen behauptet werden. Wird also bspw. über die Argdownsyntax eine Angriffsbeziehung beschrieben, die auf einem kontradiktorischen Widerspruch zwischen den Aussagen `v` und `w` beruht, müssen Sie nicht wissen, ob dieser Widerspruch wirklich besteht.
+:::
+
+
+1. Option:
+
+    ```txt
+    [T1]: p
+
+    [T2]: v
+
+    [T3]: w
+
+    <A1>: Erstes Argument
+
+    (1) p
+      <+ [T1]
+    (2) q
+    ----
+    (3) r
+
+
+    <A2>: Zweites Argument
+
+    (1) s
+    (2) t
+    ----
+    (3) u
+      -> [T1]
+
+
+    <A3>: Drittes Argument
+
+    (1) v
+      <+ [T2]
+    (2) w
+      <+ [T3]
+    ----
+    (3) x
+      -> [T1]
+    ```
+2. Option:
+
+    ```txt
+    <A1>: Erstes Argument
+      <+ [T1]: p
+
+    <A2>: Zweites Argument
+      -> [T1]
+      
+    <A3>: Drittes Argument
+      -> [T1]
+
+    [T2]: v
+      +> <A3>
+
+    [T3]: w
+      +> <A3>
+    ``` 
+3. Option:
+
+    ```txt
+    <A1>: Erstes Argument
+
+    (1) [T1]: p
+    (2) q
+    ----
+    (3) r
+
+
+    <A2>: Zweites Argument
+
+    (1) s
+    (2) t
+    ----
+    (3) u
+      -> [T1]
+
+
+    <A3>: Drittes Argument
+
+    (1) [T2]: v
+    (2) [T3]: w
+    ----
+    (3) x
+      -> [T1]
+    ```
+4. Option:
+
+    ```txt
+    [T1]: p
+
+    [T2]: v
+
+    [T3]: w
+
+    <A1>: Erstes Argument
+
+    (1) [T1]
+    (2) q
+    ----
+    (3) r
+
+
+    <A2>: Zweites Argument
+
+    (1) s
+    (2) t
+    ----
+    (3) u
+      -> [T1]
+
+
+    <A3>: Drittes Argument
+
+    (1) [T2]
+    (2) [T3]
+    ----
+    (3) x
+      -> [T1]
+    ```
+5. Option:
+
+    ```txt
+    [T1]: p
+      <+ <A1>: Erstes Argument
+
+    [T2]: v
+      <- <A2>: Zweites Argument
+
+    [T3]: w
+      <- <A3>: Drittes Argument
+    ```
+6. Option:
+
+    ```txt
+    <A1>: Erstes Argument
+      <+ [T1]: p
+
+    <A2>: Zweites Argument
+      -> [T1]
+      
+    <A3>: Drittes Argument
+      -> [T1]
+      <+ [T2]: v
+      <+ [T3]: w
+    ```
+7. Option:
+
+    ```txt
+    <A1>: Erstes Argument
+      <+ [T1]: p
+        <- <A2>: Zweites Argument
+        <- <A3>: Drittes Argument
+          <+ [T2]: v
+          <+ [T3]: w
+    ```
 
 ## Aufgabe 2 (4 Punkte/ 2 Punkte je Rekonstruktion)
 

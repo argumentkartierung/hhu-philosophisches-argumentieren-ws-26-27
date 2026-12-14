@@ -7,11 +7,19 @@ email: "sebastian.cacean@hhu.de"
 course: "Übung Philosophisches Argumentieren"
 term: "WS 26/27"
 lang: "de"
-# filters:
-#   - ../../_filters/argdown-sandbox-link-enhanced.lua
+# keep-tex: true
+# resources: 
+#   # copies the generated tex file into the output dir
+#   - argdown-guide.tex
+filters:
+  - path: ../../_filters/argdown-sandbox-link-enhanced.lua
+    at: pre-ast
+  - path: ../../_filters/argdown-strip-yaml-pdf.lua
+    at: pre-ast
+  - path: ../../_filters/argdown-sandbox-link-enhanced.lua
+    at: post-render
 format:
   html: default
-    # css: ../../_filters/argdown-sandbox-styles.css
   pdf: 
     number-sections: true
     include-in-header:
@@ -134,6 +142,9 @@ Argumente besitzen eine zum Teil komplexe interne Struktur. Sie bestehen aus Pr�
 
 Aussagen können in Argdown durch die Verwendung eckiger Klammern `[...]: ...` erstellt werden. Innerhalb der Klammern wird der Titel beziehungsweise der Name der Aussage angegeben; nach dem Doppelpunkt folgt die Formulierung der Aussage. Erstellt man Aussagen die über diese Syntax, werden sie in Argumentkarten durch Aussagekästen mit einem weißen Hintergrund dargestellt.^[Der Argdown-Parser enthält unterschiedliche Möglichkeiten dieses Verhalten anders [zu konfigurieren](https://argdown.org/guide/creating-statement-and-argument-nodes.html#choosing-a-statementselectionmode).]
 
+
+![Definition von Aussagen und Argumenten](argdown-reko-00){#fig-argdown-reko-00 width="80%"}
+
 Argumente werden durch die Verwendung spitzer Klammern über `<...>: ...` oder `<...>` erstellt. Argumentkästen werden mit einem farbigen Hintergrund dargestellt. Innerhalb der Klammern wird der Titel beziehungsweise der Name des Arguments angegeben. Der Verwendung des Doppelpunktes ermöglicht es, die Hauptidee des Arguments kurz zu  beschreiben. 
 
 ### Angriffs- und Stützungsbeziehungen
@@ -145,7 +156,11 @@ Im schematischen @ad-1 werden eine Hauptthese (`[T1]`), ein die Hauptthese stüt
 :::: {layout="[0.45, 0.55]" layout-valign="center"}
 
 :::{#ad-1}
-```argdown
+```{.argdown .remove-yaml-for-pdf}
+===
+webComponent:
+  withoutHeader: true
+===
 [T1]: Formulierung der 
 Hauptthese 
   <+ <A1>: Formulierung des
@@ -153,10 +168,17 @@ Hauptthese
   <- <A2>: Formulierung des
      Einwands gegen die Hauptthese
 ```
+
+Beispiel-Caption
+
 :::
 
 :::{#secondcol}
 ```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+===
 [T1]: Formulierung der 
 Hauptthese 
   <+ <A1>: Formulierung des
@@ -175,7 +197,11 @@ Verschachtelte Einrückungen können verwendet werden, um komplexere Argumentstr
 :::: {layout="[0.45, 0.55]" layout-valign="center"}
 
 :::{#ad-2}
-```argdown
+```{.argdown .remove-yaml-for-pdf}
+===
+webComponent:
+  withoutHeader: true
+===
 [T1]: Formulierung der 
 Hauptthese 
   <+ <A1>: Formulierung des
@@ -189,6 +215,10 @@ Hauptthese
 
 :::{#secondcol}
 ```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+===
 [T1]: Formulierung der 
 Hauptthese 
   <+ <A1>: Formulierung des
@@ -209,7 +239,11 @@ Der Doppelpunkt hinter den Klammern signalisiert, dass eine Aussage bzw. ein Arg
 :::: {layout="[0.45, 0.55]" layout-valign="center"}
 
 :::{#ad-3 fig-pos="H"}
-```argdown
+```{.argdown .remove-yaml-for-pdf}
+===
+webComponent:
+  withoutHeader: true
+===
 [T1]: Formulierung der Hauptthese 
 
 <A1>: Formulierung des stützenden
@@ -232,6 +266,10 @@ entkräftenden Arguments
 
 :::{#secondcol}
 ```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+===
 [T1]: Formulierung der Hauptthese 
 
 <A1>: Formulierung des stützenden
@@ -264,7 +302,11 @@ entkräftenden Arguments
   - Bedeutung
   - Argumentkarte
 
-- - ```argdown 
+- - ```{.argdown .remove-yaml-for-pdf} 
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
     [Aussagentitel]: Formulierung der
     Aussage. 
     ```
@@ -276,11 +318,17 @@ entkräftenden Arguments
     ===
     selection:
       excludeDisconnected: false
+    webComponent:
+      withoutHeader: true
     ===
     [Aussagentitel]: Formulierung der Aussage.
     ```
 
-- - ```argdown 
+- - ```{.argdown .remove-yaml-for-pdf} 
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
     <Argumenttitel>: Formulierung des
     Arguments. 
     ```
@@ -292,43 +340,73 @@ entkräftenden Arguments
     ===
     selection:
       excludeDisconnected: false
+    webComponent:
+      withoutHeader: true
     ===
     <Argumenttitel>: Formulierung der Arguments.
     ```
 
-- - ```argdown 
+- - ```{.argdown .remove-yaml-for-pdf} 
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
     [T1]: ...
       <+ <A1>: ...
     ```
     oder
-    ```argdown 
+    ```{.argdown .remove-yaml-for-pdf} 
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
     <A1>: ...
       +> [T1]: ...
     ```
   - Formulierung eines die These 
     `T1` **stützenden Arguments** `A1`.
   - ```argdown-map
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
     [T1]: ...
       <+ <A1>: ...
     ```
 
-- - ```argdown 
+- - ```{.argdown .remove-yaml-for-pdf} 
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
     [T1]: ...
       <- <A1>: ...
     ```
     oder
-    ```argdown 
+    ```{.argdown .remove-yaml-for-pdf} 
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
     <A1>: ...
       -> [T1]: ...
     ```
   - Formulierung eines die These 
     `T1` **angreifenden Arguments** `A1`.
   - ```argdown-map
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
     [T1]: ...
       <- <A1>: ...
     ```
 
-- - ```argdown 
+- - ```{.argdown .remove-yaml-for-pdf} 
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
     [T1]: ...
     
     <A1>: ...
@@ -341,6 +419,10 @@ entkräftenden Arguments
     über Referenzierung bereits definierter
     Elemente.
   - ```argdown-map
+    ===
+    webComponent:
+      withoutHeader: true
+    ===
     [T1]: ...
     
     <A1>: ...
@@ -429,6 +511,10 @@ Die Angriffs- und Stützungsbeziehungen in vertieften Argumentkarten sind dabei 
     ```
 :::
 
+::: {.callout-warning}
+In Argdown werden die Beziehungen zwischen Aussagen bzw. Argumenten lediglich ausgedrückt beziehungsweise beschrieben. Ob diese Beziehungen gemäß den eingeführten Definitionen wirklich bestehen, ob also bspw. zwei Aussagen in einem kontradiktorischen Widerspruch zueinander stehen, ist eine inhaltliche Frage, die unabhängig von Argdown beantwortet werden muss.
+:::
+
 ### Argumentrekonstruktionen in Argdown
 
 In Argdown kann die interne Prämissen-Konklusion-Struktur direkt unter der Definition der Argumente angegeben werden, wie in @fig-argdown-reko-01 illustriert. 
@@ -448,20 +534,29 @@ Werden in Argdown über die `[...]: ...`-Notation Aussagen mit Titeln versehen, 
 :::: {layout="[0.45, 0.55]" layout-valign="center"}
 
 :::{#ad-3-1 fig-pos="H"}
-```argdown
+```{.argdown .remove-yaml-for-pdf}
+===
+webComponent:
+  withoutHeader: true
+===
 
 <A1>: Argument A1
 
 (1) [P1]: Formulierung von P1
 (2) [P2]: Formulierung  von P2
 ----
-(3) [K]: Formulierung der Konklusion
+(3) [K]: Formulierung der 
+    Konklusion
 
 ```
 :::
 
 :::{#secondcol}
 ```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+===
 <A1>: Argument A1
 
 (1) [P1]: Formulierung von P1
@@ -480,7 +575,12 @@ Gibt man in Argdown die Prämissen-Konklusion Struktur eines Arguments an, kann 
 :::: {layout="[0.45, 0.55]" layout-valign="center"}
 
 ::: {#ad-4}
-```argdown
+```{.argdown .remove-yaml-for-pdf}
+===
+webComponent:
+  withoutHeader: true
+===
+
 <A1>
   <+ <A2>
 
@@ -502,6 +602,10 @@ Gibt man in Argdown die Prämissen-Konklusion Struktur eines Arguments an, kann 
 
 :::{#secondcol}
 ```{.argdown-map fig-align="center"}
+===
+webComponent:
+  withoutHeader: true
+===
 <A1>
   <+ <A2>
 
@@ -518,6 +622,10 @@ In Argdown gibt es verschiedene Möglichkeiten, wie man die Angriffs- und Stütz
 
 :::{#admap-1}
 ```{.argdown-map width="70%" fig-pos="H"}
+===
+webComponent:
+  withoutHeader: true
+===
 [Hauptthese]: Gott existiert.
 
 <A1>: Hauptargument für die
@@ -536,7 +644,7 @@ Existenz Gottes.
     dann existiert Gott nicht.
 (2) Es gibt vermeidbare Übel.
     <- <A3>
--- aus 1,2 mit ... --
+-- aus 1,2 mit Modus Ponens --
 (3) Gott existiert nicht.
     -> [Hauptthese]
 
@@ -574,14 +682,18 @@ Um Knoten in der Karte einzufärben, können Tags verwendet werden. Tags werden 
 
 Durch die Verwendung von Kommentaren können zusätzliche Informationen (z.B. Erklärungen zum Rekonstruktionsprozess, Quellenangaben und Notizen) in der Argdowndatei hinterlegt werden, ohne dass diese Informationen die Darstellung der Karte beeinflussen. Sie werden vom Argdown-Parser ignoriert. Es können sowohl einzelne als auch mehrere Zeilen zusammen als Kommentar gekennzeichnet werden:
 
-```argdown
+```{.argdown .remove-yaml-for-pdf}
+===
+webComponent:
+  withoutHeader: true
+===
 // Dies ist ein einzeiliger Kommentar.
 
 /* 
   Dies ist ein mehrzeiliger Kommentar.
   
   Lange Kommentare können über mehrere Zeilen gehen.
-  Alles, was innerhalb der `/* ... */`-Klammerung steht, 
+  Alles, was innerhalb der Schrägstrich-Stern-Klammerung steht, 
   wird vom Argdown-Parser ignoriert.
 */
 
@@ -600,7 +712,11 @@ Durch die Verwendung von Markdown-Überschriften können Elemente in der Argumen
 :::: {layout="[0.5, 0.5]" fig-pos="H" layout-valign="center"}
 
 :::{#ad-8}
-```argdown
+```{.argdown .remove-yaml-for-pdf}
+===
+webComponent:
+  withoutHeader: true
+===
 
 # Gruppe 1
 
@@ -675,6 +791,8 @@ color:
     contra: "#e05a5a"
 model:
   removeTagsFromText: true
+webComponent:
+  withoutHeader: true
 ===
 [T1]: Aussage #pro
   <+ <A1>: Stützendes Argument #pro
@@ -793,14 +911,14 @@ In Abhängigkeit vom verwendeten Betriebssystem lässt sich das Problem untersch
   - ![](vs-code-web-21-2.png)
 :::
 
-Unter Windows ist es leider etwas aufwendiger, das Problem zu umgehen, weil es nicht so einfach ist, die Dateiendungen von Dateien selbst festzulegen bzw. zu ändern.
+Unter **Windows** ist es leider etwas aufwendiger, das Problem zu umgehen, weil es nicht so einfach ist, die Dateiendungen von Dateien selbst festzulegen bzw. zu ändern.
 
 ::: {.callout-note}
 ## Rolle der Dateiendung für Argdown-Dateien
 Argdowndateien sind normale Textdateien. Insofern ginge auch die Endung `.txt`. Allerdings erkennt VS Code Web eine Argdowndatei (ohne weitere Konfiguration) nur über die Dateiendungen `.ad` und `.argdown`. Nur so stehen die Argdown-Funktionen der Argdown-Extension in VS Code Web zur Verfügung.
 :::
 
-Es ist allerdings auch mit wenigen Klicks in Windows möglich, die Dateiendungen selbst festzulegen.^[Details z.B. unter <https://tippsling.de/windows-11-dateityp-aendern-so-gehts-einfach/>.]
+Es ist allerdings auch in Windows mit wenigen Klicks möglich, die Dateiendungen selbst festzulegen.^[Details z.B. unter <https://tippsling.de/windows-11-dateityp-aendern-so-gehts-einfach/>.]
 
 1. Öffnen Sie den Windows-Datei-Explorer (z.B. über die Tastenkombination `Win + E`).
 2. Im Menü auf `Anzeigen/Einblenden` gehen und dann anschließend die Option `Dateinamenerweiterungen` aktivieren. Dadurch werden die Dateiendungen im Datei-Explorer sichtbar.
