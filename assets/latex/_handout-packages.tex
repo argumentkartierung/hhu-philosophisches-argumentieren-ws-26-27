@@ -5,12 +5,23 @@
 \usepackage{xcolor}
 \usepackage{fontspec}
 \setmainfont{P052}
+\setmonofont{DejaVu Sans Mono}[Scale=MatchLowercase]
+
 \usepackage[a4paper, top=3cm, bottom=2.5cm, left=2.5cm, right=2.5cm, headheight=60pt, headsep=8pt, footskip=1.5cm]{geometry}
 \newlength{\handoutlogooffset}
 \AtBeginDocument{%
   \newlength{\handoutcapht}%
   \settoheight{\handoutcapht}{\small A}%
   \setlength{\handoutlogooffset}{\dimexpr1.2cm-\handoutcapht\relax}%
+}
+% Configure Inkscape conversion for SVG images
+% Disable LaTeX text rendering to prevent duplicate text with different fonts
+\AtBeginDocument{%
+  \ifdefined\svgsetup
+    \svgsetup{%
+      inkscapelatex=false%
+    }%
+  \fi
 }
 % style for Argdown codeblocks
 \usepackage[framemethod=TikZ]{mdframed}
