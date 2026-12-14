@@ -793,6 +793,8 @@ model:
   removeTagsFromText: true
 webComponent:
   withoutHeader: true
+sourceHighlighter:
+  removeFrontMatter: false
 ===
 [T1]: Aussage #pro
   <+ <A1>: Stützendes Argument #pro
