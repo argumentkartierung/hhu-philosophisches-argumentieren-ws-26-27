@@ -328,12 +328,29 @@ ul.task-list li input[type="checkbox"] {
 </li>
       </ul>
   </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="../../content/modules/sitzung-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">Sitzung 10</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false" aria-label="Abschnitt umschalten: Sitzung 10">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../content/modules/sitzung-10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Sitzung 10</span></a>
+  <a href="../../content/notes/notes-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Notizen</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../content/assignments/assignment-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Übungsblatt</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../content/modules/sitzung-11.html" class="sidebar-item-text sidebar-link">
@@ -642,7 +659,7 @@ Abbildung&nbsp;1: Definition von Aussagen und Argumenten
 <section id="angriffs--und-stützungsbeziehungen" class="level3">
 <h3 class="anchored" data-anchor-id="angriffs--und-stützungsbeziehungen">Angriffs- und Stützungsbeziehungen</h3>
 <p>Angriffs- und Stützungsbeziehungen werden durch die Verwendung angedeuteter Pfeile definiert: Mit <code>-&gt;</code> (bzw. <code>&lt;-</code>) wird ein Angriff und mit <code>+&gt;</code> (bzw. <code>&lt;+</code>) eine Stützung ausgedrückt. Stützungsbeziehungen werden in Argumentkarten durch grüne Pfeile dargestellt und Angriffsbeziehungen durch rote Pfeile.</p>
-<p>Im schematischen <a href="#ad-1" class="quarto-xref">Argdown Beispiel&nbsp;1</a> werden eine Hauptthese (<code>[T1]</code>), ein die Hauptthese stützendes Argument (<code>&lt;A1&gt;</code>) sowie ein Einwand gegen die Hauptthese (<code>&lt;A2&gt;</code>) formuliert.</p>
+<p>Im schematischen <a href="#ad-1" class="quarto-xref">Argdown-Beispiel&nbsp;1</a> werden eine Hauptthese (<code>[T1]</code>), ein die Hauptthese stützendes Argument (<code>&lt;A1&gt;</code>) sowie ein Einwand gegen die Hauptthese (<code>&lt;A2&gt;</code>) formuliert.</p>
 <div class="quarto-layout-panel" data-layout="[0.45, 0.55]">
 <div class="quarto-layout-row quarto-layout-valign-center">
 <div class="quarto-layout-cell" style="flex-basis: 45.0%;justify-content: flex-start;">
@@ -716,7 +733,7 @@ Hauptthese
 </div></argdown-map>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-ad" id="ad-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Argdown Beispiel&nbsp;1: Beispiel-Caption <span class="ad-sandbox-link">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%5BT1%5D%3A%20Formulierung%20der%20%0AHauptthese%20%0A%20%20%3C%2B%20%3CA1%3E%3A%20Formulierung%20des%0A%20%20%20%20%20st%C3%BCtzenden%20Arguments%0A%20%20%3C-%20%3CA2%3E%3A%20Formulierung%20des%0A%20%20%20%20%20Einwands%20gegen%20die%20Hauptthese" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
+Argdown-Beispiel&nbsp;1 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%5BT1%5D%3A%20Formulierung%20der%20%0AHauptthese%20%0A%20%20%3C%2B%20%3CA1%3E%3A%20Formulierung%20des%0A%20%20%20%20%20st%C3%BCtzenden%20Arguments%0A%20%20%3C-%20%3CA2%3E%3A%20Formulierung%20des%0A%20%20%20%20%20Einwands%20gegen%20die%20Hauptthese" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
 </figcaption>
 </figure>
 </div>
@@ -789,8 +806,8 @@ Hauptthese
 </div>
 </div>
 </div>
-<p>Wie im <a href="#ad-1" class="quarto-xref">Argdown Beispiel&nbsp;1</a> illustriert, gibt die Einrückung an, auf welche Elemente sich die angegebenen Argumentbeziehungen beziehen. Diese Einrückungen können durch Leerzeichen oder Tabs erzeugt werden.</p>
-<p>Verschachtelte Einrückungen können verwendet werden, um komplexere Argumentstrukturen zu beschreiben:<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> <a href="#ad-2" class="quarto-xref">Argdown Beispiel&nbsp;2</a> erweitert die vorherige Struktur um eine Entkräftung des Einwands durch die Formulierung eines weiteren Arguments (<code>&lt;A3&gt;</code>), das den Einwand angreift. <code>&lt;A1&gt;</code> und <code>&lt;A2&gt;</code> sind gegenüber <code>[T1]</code> eingerückt. Das signalisert, dass sich die angegebenen Argumentbeziehungen auf <code>[T1]</code> beziehen. <code>&lt;A3&gt;</code> ist gegenüber <code>&lt;A2&gt;</code> eingerückt, was anzeigt, dass sich die Argumentbeziehung auf <code>&lt;A2&gt;</code> bezieht. Auf diese Weise lassen sich beliebig tiefe Argumenthierarchien erstellen.</p>
+<p>Wie im <a href="#ad-1" class="quarto-xref">Argdown-Beispiel&nbsp;1</a> illustriert, gibt die Einrückung an, auf welche Elemente sich die angegebenen Argumentbeziehungen beziehen. Diese Einrückungen können durch Leerzeichen oder Tabs erzeugt werden.</p>
+<p>Verschachtelte Einrückungen können verwendet werden, um komplexere Argumentstrukturen zu beschreiben:<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> <a href="#ad-2" class="quarto-xref">Argdown-Beispiel&nbsp;2</a> erweitert die vorherige Struktur um eine Entkräftung des Einwands durch die Formulierung eines weiteren Arguments (<code>&lt;A3&gt;</code>), das den Einwand angreift. <code>&lt;A1&gt;</code> und <code>&lt;A2&gt;</code> sind gegenüber <code>[T1]</code> eingerückt. Das signalisert, dass sich die angegebenen Argumentbeziehungen auf <code>[T1]</code> beziehen. <code>&lt;A3&gt;</code> ist gegenüber <code>&lt;A2&gt;</code> eingerückt, was anzeigt, dass sich die Argumentbeziehung auf <code>&lt;A2&gt;</code> bezieht. Auf diese Weise lassen sich beliebig tiefe Argumenthierarchien erstellen.</p>
 <div class="quarto-layout-panel" data-layout="[0.45, 0.55]">
 <div class="quarto-layout-row quarto-layout-valign-center">
 <div class="quarto-layout-cell" style="flex-basis: 45.0%;justify-content: flex-start;">
@@ -884,7 +901,7 @@ Hauptthese
 </div></argdown-map>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-ad" id="ad-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Argdown Beispiel&nbsp;2 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%5BT1%5D%3A%20Formulierung%20der%20%0AHauptthese%20%0A%20%20%3C%2B%20%3CA1%3E%3A%20Formulierung%20des%0A%20%20%20%20%20st%C3%BCtzenden%20Arguments%0A%20%20%3C-%20%3CA2%3E%3A%20Formulierung%20des%0A%20%20%20%20%20Einwands%20gegen%20die%20Hauptthese%0A%20%20%20%20%3C-%20%3CA3%3E%3A%20Formulierung%20des%0A%20%20%20%20entkr%C3%A4ftenden%20Arguments" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
+Argdown-Beispiel&nbsp;2 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%5BT1%5D%3A%20Formulierung%20der%20%0AHauptthese%20%0A%20%20%3C%2B%20%3CA1%3E%3A%20Formulierung%20des%0A%20%20%20%20%20st%C3%BCtzenden%20Arguments%0A%20%20%3C-%20%3CA2%3E%3A%20Formulierung%20des%0A%20%20%20%20%20Einwands%20gegen%20die%20Hauptthese%0A%20%20%20%20%3C-%20%3CA3%3E%3A%20Formulierung%20des%0A%20%20%20%20entkr%C3%A4ftenden%20Arguments" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
 </figcaption>
 </figure>
 </div>
@@ -981,7 +998,7 @@ Hauptthese
 </section>
 <section id="referenzierungen-von-aussagen-und-argumenten" class="level3">
 <h3 class="anchored" data-anchor-id="referenzierungen-von-aussagen-und-argumenten">Referenzierungen von Aussagen und Argumenten</h3>
-<p>Der Doppelpunkt hinter den Klammern signalisiert, dass eine Aussage bzw. ein Argument neu definiert wird. Ein bereits definiertes Element kann aber auch über seinen Titel bzw. Namen referenziert werden, indem man die Klammern mit dem entsprechenden Titel bzw. Namen ohne Doppelpunkt verwendet.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> Damit lassen sich zum Beispiel Argumentbeziehungen unabhängig von der Definition der Elemente beschreiben. <a href="#ad-3" class="quarto-xref">Argdown Beispiel&nbsp;3</a> beschreibt dieselben Elemente und Argumentbeziehungen wie im <a href="#ad-2" class="quarto-xref">Argdown Beispiel&nbsp;2</a>, indem es bereits definierten Elemente referenziert. Erst werden die Hauptthese und die Argumente ohne deren Argumentbeziehungen beschrieben, danach werden die Argumentbeziehungen durch die Referenzierung der bereits definierten Elemente formuliert.</p>
+<p>Der Doppelpunkt hinter den Klammern signalisiert, dass eine Aussage bzw. ein Argument neu definiert wird. Ein bereits definiertes Element kann aber auch über seinen Titel bzw. Namen referenziert werden, indem man die Klammern mit dem entsprechenden Titel bzw. Namen ohne Doppelpunkt verwendet.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> Damit lassen sich zum Beispiel Argumentbeziehungen unabhängig von der Definition der Elemente beschreiben. <a href="#ad-3" class="quarto-xref">Argdown-Beispiel&nbsp;3</a> beschreibt dieselben Elemente und Argumentbeziehungen wie im <a href="#ad-2" class="quarto-xref">Argdown-Beispiel&nbsp;2</a>, indem es bereits definierten Elemente referenziert. Erst werden die Hauptthese und die Argumente ohne deren Argumentbeziehungen beschrieben, danach werden die Argumentbeziehungen durch die Referenzierung der bereits definierten Elemente formuliert.</p>
 <div class="quarto-layout-panel" data-layout="[0.45, 0.55]">
 <div class="quarto-layout-row quarto-layout-valign-center">
 <div class="quarto-layout-cell" style="flex-basis: 45.0%;justify-content: flex-start;">
@@ -1084,7 +1101,7 @@ entkräftenden Arguments
 </div></argdown-map>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-ad" id="ad-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Argdown Beispiel&nbsp;3 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%5BT1%5D%3A%20Formulierung%20der%20Hauptthese%20%0A%0A%3CA1%3E%3A%20Formulierung%20des%20st%C3%BCtzenden%0AArguments%0A%0A%3CA2%3E%3A%20Formulierung%20des%20Einwands%20%0Agegen%20die%20Hauptthese%0A%0A%3CA3%3E%3A%20Formulierung%20des%20%0Aentkr%C3%A4ftenden%20Arguments%0A%0A%5BT1%5D%0A%20%20%3C%2B%20%3CA1%3E%0A%20%20%3C-%20%3CA2%3E%0A%0A%3CA2%3E%0A%20%20%3C-%20%3CA3%3E" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
+Argdown-Beispiel&nbsp;3 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%5BT1%5D%3A%20Formulierung%20der%20Hauptthese%20%0A%0A%3CA1%3E%3A%20Formulierung%20des%20st%C3%BCtzenden%0AArguments%0A%0A%3CA2%3E%3A%20Formulierung%20des%20Einwands%20%0Agegen%20die%20Hauptthese%0A%0A%3CA3%3E%3A%20Formulierung%20des%20%0Aentkr%C3%A4ftenden%20Arguments%0A%0A%5BT1%5D%0A%20%20%3C%2B%20%3CA1%3E%0A%20%20%3C-%20%3CA2%3E%0A%0A%3CA2%3E%0A%20%20%3C-%20%3CA3%3E" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
 </figcaption>
 </figure>
 </div>
@@ -1970,7 +1987,7 @@ Wichtig
 </section>
 <section id="visualisierung-der-internen-struktur-von-argumenten" class="level3">
 <h3 class="anchored" data-anchor-id="visualisierung-der-internen-struktur-von-argumenten">Visualisierung der internen Struktur von Argumenten</h3>
-<p>Werden in Argdown über die <code>[...]: ...</code>-Notation Aussagen mit Titeln versehen, werden sie in Argumentkarten über Aussagenkästen dargestellt. Diese Notation kann auch innerhalb der Listendarstellung von Argumenten verwendet werden. So kann man selbst entscheiden, wieviel der internen Struktur der Argumente in der Argumentkarte sichtbar sein soll. Im <a href="#ad-3-1" class="quarto-xref">Argdown Beispiel&nbsp;4</a> werden zum Beispiel alle Aussagen des Arguments als Aussagekästen dargestellt. Die entsprechenden Pfeile werden dann automatisch zwischen den Aussagenkästen gezeichnet.</p>
+<p>Werden in Argdown über die <code>[...]: ...</code>-Notation Aussagen mit Titeln versehen, werden sie in Argumentkarten über Aussagenkästen dargestellt. Diese Notation kann auch innerhalb der Listendarstellung von Argumenten verwendet werden. So kann man selbst entscheiden, wieviel der internen Struktur der Argumente in der Argumentkarte sichtbar sein soll. Im <a href="#ad-3-1" class="quarto-xref">Argdown-Beispiel&nbsp;4</a> werden zum Beispiel alle Aussagen des Arguments als Aussagekästen dargestellt. Die entsprechenden Pfeile werden dann automatisch zwischen den Aussagenkästen gezeichnet.</p>
 <div class="quarto-layout-panel" data-layout="[0.45, 0.55]">
 <div class="quarto-layout-row quarto-layout-valign-center">
 <div class="quarto-layout-cell" style="flex-basis: 45.0%;justify-content: flex-start;">
@@ -2063,7 +2080,7 @@ Wichtig
 </div></argdown-map>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-ad" id="ad-3-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Argdown Beispiel&nbsp;4 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%0A%3CA1%3E%3A%20Argument%20A1%0A%0A%281%29%20%5BP1%5D%3A%20Formulierung%20von%20P1%0A%282%29%20%5BP2%5D%3A%20Formulierung%20%20von%20P2%0A----%0A%283%29%20%5BK%5D%3A%20Formulierung%20der%20%0A%20%20%20%20Konklusion%0A" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
+Argdown-Beispiel&nbsp;4 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%0A%3CA1%3E%3A%20Argument%20A1%0A%0A%281%29%20%5BP1%5D%3A%20Formulierung%20von%20P1%0A%282%29%20%5BP2%5D%3A%20Formulierung%20%20von%20P2%0A----%0A%283%29%20%5BK%5D%3A%20Formulierung%20der%20%0A%20%20%20%20Konklusion%0A" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
 </figcaption>
 </figure>
 </div>
@@ -2157,7 +2174,7 @@ Argdown Beispiel&nbsp;4 <span class="ad-sandbox-link" data-bare="true">(<a href=
 </section>
 <section id="argumentbeziehungen-in-vertieften-argumentkarten" class="level3">
 <h3 class="anchored" data-anchor-id="argumentbeziehungen-in-vertieften-argumentkarten">Argumentbeziehungen in vertieften Argumentkarten</h3>
-<p>Gibt man in Argdown die Prämissen-Konklusion Struktur eines Arguments an, kann man die eingehenden und ausgehenden Stützungsrelationen weiterhin unterhalb der Argumentdefinition anführen (wie in <a href="#ad-4" class="quarto-xref">Argdown Beispiel&nbsp;5</a> illustriert).</p>
+<p>Gibt man in Argdown die Prämissen-Konklusion Struktur eines Arguments an, kann man die eingehenden und ausgehenden Stützungsrelationen weiterhin unterhalb der Argumentdefinition anführen (wie in <a href="#ad-4" class="quarto-xref">Argdown-Beispiel&nbsp;5</a> illustriert).</p>
 <div class="quarto-layout-panel" data-layout="[0.45, 0.55]">
 <div class="quarto-layout-row quarto-layout-valign-center">
 <div class="quarto-layout-cell" style="flex-basis: 45.0%;justify-content: flex-start;">
@@ -2218,7 +2235,7 @@ Argdown Beispiel&nbsp;4 <span class="ad-sandbox-link" data-bare="true">(<a href=
 </div></argdown-map>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-ad" id="ad-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Argdown Beispiel&nbsp;5 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%0A%3CA1%3E%0A%20%20%3C%2B%20%3CA2%3E%0A%0A%281%29%20Erste%20Pr%C3%A4misse%0A%282%29%20Zweite%20Pr%C3%A4misse%0A--%20aus%201%2C2%20mit%20...%20--%0A%283%29%20Konklusion%0A%0A%0A%3CA2%3E%0A%0A%281%29%20Erste%20Pr%C3%A4misse%0A%282%29%20Zweite%20Pr%C3%A4misse%0A--%20aus%201%2C2%20mit%20...%20--%0A%283%29%20Konklusion%0A" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
+Argdown-Beispiel&nbsp;5 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%0A%3CA1%3E%0A%20%20%3C%2B%20%3CA2%3E%0A%0A%281%29%20Erste%20Pr%C3%A4misse%0A%282%29%20Zweite%20Pr%C3%A4misse%0A--%20aus%201%2C2%20mit%20...%20--%0A%283%29%20Konklusion%0A%0A%0A%3CA2%3E%0A%0A%281%29%20Erste%20Pr%C3%A4misse%0A%282%29%20Zweite%20Pr%C3%A4misse%0A--%20aus%201%2C2%20mit%20...%20--%0A%283%29%20Konklusion%0A" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
 </figcaption>
 </figure>
 </div>
@@ -2266,7 +2283,7 @@ Argdown Beispiel&nbsp;5 <span class="ad-sandbox-link" data-bare="true">(<a href=
 </div>
 </div>
 </div>
-<p>Sind die Argumente aber wie in <a href="#ad-4" class="quarto-xref">Argdown Beispiel&nbsp;5</a> bereits in ihrer Prämissen-Konklusion-Struktur rekonstruiert, kann und sollte man explizit angeben, auf welche Prämissen und Konklusionen sich die eingehenden und ausgehenden Stützungs- und Angriffsrelationen gemäß den Definitionen beziehen. In <a href="#ad-4" class="quarto-xref">Argdown Beispiel&nbsp;5</a> kann man bspw. dem Argdowntext nicht entnehmen, welche Prämisse von <code>&lt;A1&gt;</code> über <code>&lt;A2&gt;</code> begründet wird.</p>
+<p>Sind die Argumente aber wie in <a href="#ad-4" class="quarto-xref">Argdown-Beispiel&nbsp;5</a> bereits in ihrer Prämissen-Konklusion-Struktur rekonstruiert, kann und sollte man explizit angeben, auf welche Prämissen und Konklusionen sich die eingehenden und ausgehenden Stützungs- und Angriffsrelationen gemäß den Definitionen beziehen. In <a href="#ad-4" class="quarto-xref">Argdown-Beispiel&nbsp;5</a> kann man bspw. dem Argdowntext nicht entnehmen, welche Prämisse von <code>&lt;A1&gt;</code> über <code>&lt;A2&gt;</code> begründet wird.</p>
 <p>In Argdown gibt es verschiedene Möglichkeiten, wie man die Angriffs- und Stützungbeziehungen auf der Ebene der einzelnen Prämissen und Konklusionen explizit angibt. <a href="#fig-argdown-reko-02" class="quarto-xref">Abbildung&nbsp;3</a> illustriert die wichtigsten. <a href="#admap-1" class="quarto-xref">Argumentkarte&nbsp;1</a> ist die resultierende Argumentkarte.</p>
 <div id="fig-argdown-reko-02" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-pos="H">
 <figure class="quarto-float quarto-float-fig figure">
@@ -2494,7 +2511,7 @@ Argumentkarte&nbsp;1
 <section id="gruppierung-von-elementen" class="level3">
 <h3 class="anchored" data-anchor-id="gruppierung-von-elementen">Gruppierung von Elementen</h3>
 <p>Durch die Verwendung von Markdown-Überschriften können Elemente in der Argumentkarte gruppiert werden. Überschriften werden über Rauten (<code>#</code>) definiert, wobei die Anzahl der Rauten die Hierarchieebene der Gruppe bestimmt.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> Der angezeigte Text der Überschrift wird als Gruppentitel verwendet. Wichtig ist, dass zwischen den Rauten und dem Überschriftentext ein Leerzeichen steht, um Gruppen von Tags abzugrenzen.</p>
-<div class="quarto-layout-panel" data-layout="[0.5, 0.5]" data-fig-pos="H">
+<div class="quarto-layout-panel" data-fig-pos="H" data-layout="[0.5, 0.5]">
 <div class="quarto-layout-row quarto-layout-valign-center">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div id="ad-8" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -2627,7 +2644,7 @@ Argumentkarte&nbsp;1
 </div></argdown-map>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-ad" id="ad-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Argdown Beispiel&nbsp;6 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%0A%23%20Gruppe%201%0A%0A%5BT1%5D%3A%20Hauptthese%0A%0A%23%23%20Untergruppe%201%0A%0A%3CA1%3E%0A%20%20%2B%3E%20%5BT1%5D%0A%0A%3CA2%3E%0A%20%20%2B%3E%20%5BT1%5D%0A%0A%23%23%20Untergruppe%202%0A%0A%3CA3%3E%0A%20%20-%3E%20%3CA1%3E%0A%0A%3CA4%3E%0A%20%20-%3E%20%3CA2%3E" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
+Argdown-Beispiel&nbsp;6 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0A%3D%3D%3D%0A%0A%23%20Gruppe%201%0A%0A%5BT1%5D%3A%20Hauptthese%0A%0A%23%23%20Untergruppe%201%0A%0A%3CA1%3E%0A%20%20%2B%3E%20%5BT1%5D%0A%0A%3CA2%3E%0A%20%20%2B%3E%20%5BT1%5D%0A%0A%23%23%20Untergruppe%202%0A%0A%3CA3%3E%0A%20%20-%3E%20%3CA1%3E%0A%0A%3CA4%3E%0A%20%20-%3E%20%3CA2%3E" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
 </figcaption>
 </figure>
 </div>
@@ -2767,7 +2784,7 @@ Argdown Beispiel&nbsp;6 <span class="ad-sandbox-link" data-bare="true">(<a href=
 <p>Der Argdown-Parser kann über den YAML-Header (Frontmatter) am Anfang einer Argdown-Datei konfiguriert werden. Im YAML-Header, der über drei Gleichheitszeichen (<code>===</code>) eingeleitet und beendet wird, lassen sich verschiedene Konfigurationsoptionen festlegen. Wichtig ist, dass die Konfiguration innerhalb der Gleichheitszeichen erfolgt und korrekter <a href="https://yaml.org/">YAML-Syntax</a> entspricht.</p>
 <p>Im folgenden Beispiel wird gezeigt, wie man die den Tags zugeordneten Farben explizit festlegen kann. Außerdem wird über <code>removeTagsFromText</code> konfiguriert, dass die Tags in der Argumentkarte ausgeblendet werden.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></p>
 <p>Explizite <strong>Zuordnung von Farben zu Tags</strong>:</p>
-<div class="quarto-layout-panel" data-layout="[0.5, 0.5]" data-fig-pos="H">
+<div class="quarto-layout-panel" data-fig-pos="H" data-layout="[0.5, 0.5]">
 <div class="quarto-layout-row quarto-layout-valign-center">
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div id="ad-5" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -2847,7 +2864,7 @@ sourceHighlighter:
 </div></argdown-map>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-ad" id="ad-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Argdown Beispiel&nbsp;7 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0Acolor%3A%0A%20%20tagColors%3A%0A%20%20%20%20pro%3A%20%22%2364b964%22%0A%20%20%20%20contra%3A%20%22%23e05a5a%22%0Amodel%3A%0A%20%20removeTagsFromText%3A%20true%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0AsourceHighlighter%3A%0A%20%20removeFrontMatter%3A%20false%0A%3D%3D%3D%0A%5BT1%5D%3A%20Aussage%20%23pro%0A%20%20%3C%2B%20%3CA1%3E%3A%20St%C3%BCtzendes%20Argument%20%23pro%0A%20%20%3C-%20%3CA2%3E%3A%20Angreifendes%20Argument%20%23contra" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
+Argdown-Beispiel&nbsp;7 <span class="ad-sandbox-link" data-bare="true">(<a href="https://argdown.org/sandbox/map/?argdown=%3D%3D%3D%0Acolor%3A%0A%20%20tagColors%3A%0A%20%20%20%20pro%3A%20%22%2364b964%22%0A%20%20%20%20contra%3A%20%22%23e05a5a%22%0Amodel%3A%0A%20%20removeTagsFromText%3A%20true%0AwebComponent%3A%0A%20%20withoutHeader%3A%20true%0AsourceHighlighter%3A%0A%20%20removeFrontMatter%3A%20false%0A%3D%3D%3D%0A%5BT1%5D%3A%20Aussage%20%23pro%0A%20%20%3C%2B%20%3CA1%3E%3A%20St%C3%BCtzendes%20Argument%20%23pro%0A%20%20%3C-%20%3CA2%3E%3A%20Angreifendes%20Argument%20%23contra" title="In der Argdown-Sandbox öffnen">Sandbox&nbsp;↗</a>)</span>
 </figcaption>
 </figure>
 </div>
