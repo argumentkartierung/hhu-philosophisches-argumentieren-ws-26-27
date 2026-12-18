@@ -1,0 +1,547 @@
+---
+title: "Sitzung 10: Rekonstruktion von Argumenten mit allgemeinen Prinzipien, Teil 1"
+date: "2026-12-18"
+author: "Sebastian Cacean"
+organization: "Heinrich-Heine-Universität Düsseldorf"
+institute: "Institut für Philosophie"
+email: "sebastian.cacean@hhu.de"
+course: "Übung Philosophisches Argumentieren"
+term: "WS 26/27"
+lang: "de"
+format:
+  revealjs:
+    theme: [default, ../../assets/styles/slides.scss]
+    slide-number: true
+    preview-links: auto
+---
+
+## Programm für die heutige Sitzung
+
+1. Skizzierung der Abtreibungsdebatte nach Marquis
+2. Rekonstruktion des Pro-Choice Hauptarguments
+3. Prädikatenlogische Formalisierung und Schlussmuster
+
+# 1. Skizzierung der Abtreibungsdebatte nach Marquis
+
+# 2. Rekonstruktion des Pro-Choice Hauptarguments
+
+## Eine mögliche Rekonstruktion
+
+```argdown
+<A2 Pro-Choice-Argument>
+
+(1) Föten sind weder rational noch besitzen sie
+    die Fähigkeit, komplex zu kommunizieren,
+    noch besitzen sie ein Konzept von sich selbst,
+    das über die Zeit hinweg besteht.
+(2) Wenn etwas weder rational ist, noch die Fähigkeit
+    besitzt, komplex zu kommunizieren, noch ein
+    Konzept von sich selbst hat, das über die Zeit
+    hinweg besteht, dann ist es keine Person.
+-- aus 1,2 --
+(3) Föten sind keine Personen.
+(4) Nur Personen haben ein Recht auf Leben.
+-- aus 3,4 --
+(5) Föten haben nicht ein Recht auf Leben.
+(6) Wenn Föten nicht ein Recht auf Leben haben,
+    dann ist Abtreibung moralisch zulässig.
+-- aus 5,6 --
+(7) Abtreibung ist moralisch erlaubt.
+```
+
+🤔 Ist das schon deduktiv gültig? Wenn ja: mit welchen Schlussmustern folgen die Konklusionen?
+
+## Erster Teilschluss
+
+```argdown
+(1) Föten sind weder rational noch besitzen sie
+    die Fähigkeit, komplex zu kommunizieren,
+    noch besitzen sie ein Konzept von sich selbst,
+    das über die Zeit hinweg besteht.
+    // p
+(2) Wenn etwas weder rational ist, noch die Fähigkeit
+    besitzt, komplex zu kommunizieren, noch ein
+    Konzept von sich selbst hat, das über die Zeit
+    hinweg besteht, dann ist es keine Person.
+    // p → q (?)
+-- aus 1,2 mit Modus Ponens (?) --
+(3) Föten sind keine Personen.
+    // q
+```
+
+## Formalisierung der zweiten Prämisse
+
+Wie kann man den folgenden Satz formalisieren?
+
+> **Wenn** etwas weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, **dann** ist es keine Person.
+
+🤔 Ist das eine (aussagenlogische) Subjunktion? 
+
+## Wiederholung: Adäquatheitsbedingungen der Formalisierung
+
+:::{.callout-warning}
+# Adäquatheitsbedingungen der aussagenlogischen Formalisierung
+1. Sätze haben eine aussagenlogische Form nur dann, wenn das, wofür die Platzhalter $p,q,..$ stehen, für sich **allein** genommen Aussagesätze sind.
+2. Der „zurückübersetzte“ Satz sollte entweder bedeutungsgleich mit dem Ausgangssatz sein oder aus ihm folgen. Vor allem dürfen keine Bedeutungsbestandteile hinzugefügt werden, die nicht im Ausgangssatz enthalten sind!
+:::
+
+## Formalisierung der zweiten Prämisse als Subjunktion
+
+> Wenn etwas weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist es keine Person.
+
+Annahme: Der Satz hat die Form *"Wenn p, dann q."*: 
+
++ `p`: Etwas ist weder rational, noch besitzt es die Fähigkeit, komplex zu kommunizieren, noch hat es ein Konzept von sich selbst, das über die Zeit hinweg besteht.
++ `q`: Etwas ist keine Person.
+
+Wie muss man `p` und `q` verstehen, dass es für sich allein (verständliche) Aussagesätze sind? 
+
+## Formalisierung der zweiten Prämisse als Subjunktion
+
+> Wenn etwas weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist es keine Person.
+
+Annahme: Der Satz hat die Form *"Wenn p, dann q."*: 
+
++ `p`: Etwas ist weder rational, noch besitzt es die Fähigkeit, komplex zu kommunizieren, noch hat es ein Konzept von sich selbst, das über die Zeit hinweg besteht.
++ `q`: Etwas ist keine Person.
+
+Wie muss man `p` und `q` verstehen, dass es für sich allein (verständliche) Aussagesätze sind? 
+
+Sind das für sich genommen wahrheitsfähige Aussagesätze, muss man "etwas" als "irgendetwas" lesen, was man wiederum mit "Es gibt etwas, das ... ist."
+
+## Formalisierung der zweiten Prämisse als Subjunktion
+
+> Wenn etwas weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist es keine Person.
+
+Annahme: Der Satz hat die Form *"Wenn p, dann q."*: 
+
++ `p`: Es gibt etwas das weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht.
++ `q`: Es gibt etwas das keine Person ist.
+
+Beide wären für sich genommen wahrheitsfähige Aussagesätze. ✅
+
+*Zurückübersetzter Satz:* "**Wenn** es etwas gibt, dass ..., **dann** gibt es etwas das keine Person ist."
+
+Ist die zweite Adäquatheitsbedingung erfüllt? Ist der zurückübersetzte Satz mit dem Ausgangssatz bedeutungsgleich oder folgt er zumindest aus ihm?
+
+## Formalisierung der zweiten Prämisse als Subjunktion
+
+> Wenn etwas weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist es keine Person.
+
+*Zurückübersetzter Satz:* "**Wenn** es etwas gibt, dass ..., **dann** gibt es etwas das keine Person ist."
+
+🤔 Ist der zurückübersetzte Satz mit dem Ausgangssatz bedeutungsgleich?
+
+## Formalisierung der zweiten Prämisse als Subjunktion
+
+> Wenn etwas weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist es keine Person.
+
+*Zurückübersetzter Satz:* "**Wenn** es etwas gibt, dass ..., **dann** gibt es etwas, das keine Person ist."
+
+Ist der zurückübersetzte Satz mit dem Ausgangssatz bedeutungsgleich? ❌ 
+
+Es fehlen wichtige Bedeutungsbestandteile:
+
++ Im Ausgangssatz gibt es einen wichtigen Bezug zwischen Vordersatz und Nachsatz: Das "etwas" referenziert auf den gleichen "Gegenstand". Angedeutet: "Wenn etwas ..., dann ist **dieses** etwas ..". Dieser Bezug besteht nicht im zurückübersetzten Satz.
+
+## Formalisierung der zweiten Prämisse als Subjunktion
+
+> Wenn etwas weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist es keine Person.
+
+Zurückübersetzter Satz: "**Wenn** es etwas gibt, dass ..., **dann** gibt es etwas das keine Person ist."
+
+🤔 Folgt der zurückübersetzte Satz aber zumindest aus dem Ausgangssatz?
+
+
+## Formalisierung der zweiten Prämisse als Subjunktion
+
+> Wenn etwas weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist es keine Person.
+
+Zurückübersetzter Satz: "**Wenn** es etwas gibt, dass ..., **dann** gibt es etwas das keine Person ist."
+
+Folgt der zurückübersetzte Satz aber zumindest aus dem Ausgangssatz? ✅
+
+## Einsetzung in unser Teil-Argument
+
+```argdown
+(1) Föten sind weder rational noch besitzen sie
+    die Fähigkeit, komplex zu kommunizieren,
+    noch besitzen sie ein Konzept von sich selbst,
+    das über die Zeit hinweg besteht.
+(2) Wenn es etwas gibt, dass ..., dann
+    gibt es etwas, das keine Person ist.
+-- aus 1,2 mit Modus Ponens (?) --
+(3) Föten sind keine Personen.
+```
+
+## Einsetzung in unser Teil-Argument
+
+```argdown
+(1) Föten sind weder rational noch besitzen sie
+    die Fähigkeit, komplex zu kommunizieren,
+    noch besitzen sie ein Konzept von sich selbst,
+    das über die Zeit hinweg besteht.
+    // p
+(2) Wenn es etwas gibt, dass ..., dann
+    gibt es etwas, das keine Person ist.
+    // r → q
+-- aus 1,2 mit Modus Ponens (?) --
+(3) Föten sind keine Personen.
+    // s
+```
+
+Mit dieser Formalisierung ist das Teilargument aber nicht deduktiv gültig, da sich die erste Prämisse nicht als `r` formalisieren lässt. (`r` sagt etwas ganz anderes aus als `p`, und `r` folgt auch nicht aus der ersten Prämisse). Das Gleiche gilt für den Nachsatz und die Konklusion.
+
+👉 Bei der Formalisierung gingen Bedeutungsbestandteile verloren, die wichtig für die deduktive Gültigkeit des Arguments sind.
+
+## Alternative Formalisierung der zweiten Prämisse
+
+> Wenn etwas weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist es keine Person.
+
+Was wir suchen: Der Bezug zwischen Vorder- und Nachsatz soll bestehen bleiben.
+
+Können wir den Satz so umformulieren, dass die Allgemeinheit bestehen bleibt?
+
+## Alternative Formalisierung der zweiten Prämisse
+
+Vielleicht so: 
+
+> Für alle Gegenstände x gilt: Wenn x weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist x keine Person.
+
+Was dadurch explizit wird: 
+
++ Die Wenn-dann-Konstruktion steht innerhalb des "Für alle x gilt: ...".
++ Die Wenn-dann-Konstruktion ist nicht für  sich genommen ein Aussagesatz, nur der ganze Satz!
++ Man könnten den ganzen Satz auch weiterhin einfach als `p` formalisieren. Aber das hilft uns nicht weiter, um die Gültigkeit des Teilarguments zu zeigen.
+
+👉 Mit dieser Analyse haben wir die *interne* Struktur des Satzes explizit gemacht. (Damit werden dann aber wohl unsere aussagenlogischen Schlussmuster nicht mehr ausreichen, um die deduktive Gültigkeit des Teilarguments zu zeigen.)
+
+# 3. Prädikatenlogische Formalisierung und Schlussmuster
+
+## Aussagenlogische und prädikatenlogische Analyse
+
+Wir unterscheiden:
+
+1. **Aussagenlogische Analyse:** kleinste Bestandteile der Analyse sind Aussagesätze und Satzoperatoren der Aussagenlogik
+	+ Bsp. Konjunktion: `p und q`
+2. **Prädikatenlogische Analyse:** Hier werden Aussagesätze z.T. in ihrer internen Struktur analysiert. Kleinste Bestandteile können sein: Quantoren, Variablen, Eigennamen, Prädikate, Relationen.
+
+## Prädikatenlogische Analyse
+
+Bei der *prädikatenlogische Analyse* werden Aussagesätze z.T. in ihrer internen Struktur analysiert.
+
++ Wir unterscheiden:
+	1. Eigennamen 
+	2. Eigenschaften bzw. Relationen (= ein- und mehrstellige Prädikate)
+	3. Quantoren und Variablen
+
+## Prädikatenlogische Analyse: Eigennamen
+
+**Eigenamen** referieren auf konkrete oder abstrakte Gegenstände
+
++ Beispiele für Eigennamen:
+	+ Peter
+	+ die Elbphilharmonie
+	+ Griechenland
+	+ das Jahr 2012
+	+ ...
+
++ schematische Platzhalter: a,b,c, ...,m
+
+## Prädikatenlogische Analyse: Prädikate
+
+**n-stellige Prädikate** werden benutzt um Eigenschaften von Gegenständen auszudrücken:
+
++ Beispiele für einstellige Prädikate:
+	+ ein Mensch sein, rot sein, ein Planet sein,...
++ Beispiele für zweistellige Prädikate:
+	+ Bruder von sein, schneller als sein, westlich von sein
++ Beispiel für dreistellige Prädikate
+	+ Bruder von sein und Vater von sein
+
++ schematische Platzhalter für Prädikate: F,G,H,...
+
+Angewendet auf Eigennamen in Beispielen:
+
+1. Peter ist ein Mensch. (schematisch: F(a))
+2. Tarzan ist stärker als Einstein. (schematisch: G(a,b))
+
+## Prädikatenlogische Analyse: Quantoren
+
+**Quantoren** werden benutzt um auszudrücken, dass Gegenstände bestimmter Menge bestimmte Eigenschafte besitzen:
+
+Beispiele für Quantoren:
+
+1. Für alle Gegenstände x gilt: ... (*Allquantor*)
+2. Es gibt (mind.) einen Gegenstand x für den gilt: ... (*Existenzquantor*)
+3. Es gibt Gegenstände x, so dass gilt: ...
+4. Es gibt genau einen Gegenstand x für den gilt:...
+5. Für alle Gegenstände x gibt es einen Gegenstand y, so dass gilt:... 
+
++ `x`,`y` werden Variablen genannt. 
++ Für den All- und Existenzquantor werden spezielle Zeichen eingeführt:
+	+ Allquantor: ∀
+	+ Existenzquantor: ∃
+
+<!--
+## Prädikatenlogische Analyse
+
+Was genau wird aber mit "alle Gegenstände" gemeint? Logiker sprechen hier vom Gegenstandsbereich (oder auch Träger).
+
++ Alle aktual existenten? Alle möglichen? Nur konkrete Gegenstände oder auch abstrakte?
+
++ Damit mit den Schlussmustern nichts schief läuft, darf in einem bestimmten Rekonstruktionskontext der Gegenstandsbereiche nicht variieren.
++ Daher wählt man den Gegenstandsbereich einfach möglichst groß.
+
+## Prädikatenlogische Analyse: Allq. Subjunktion
+
+> *"Logiker\*innen sind gute Philosophen\*innen"*
+
+-->
+
+## Prädikatenlogische Analyse der zweiten Prämisse: 1. Möglichkeit
+
+> Für alle Gegenstände x gilt: Wenn x weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist x keine Person.
+
+Formalisierung: `∀x:G(x)→¬P(x)`
+
+Zuordnungsliste:
+
++ `G(x)`: x ist weder rational, noch besitzt die Fähigkeit, komplex zu kommunizieren, noch hat ein Konzept von sich selbst, das über die Zeit hinweg besteht
++ `P(x)`: x ist eine Person
+
+## Prädikatenlogische Analyse der zweiten Prämisse. 2. Möglichkeit
+
+> Für alle Gegenstände x gilt: Wenn x weder rational ist, noch die Fähigkeit besitzt, komplex zu kommunizieren, noch ein Konzept von sich selbst hat, das über die Zeit hinweg besteht, dann ist x keine Person.
+
+Formalisierung: `∀x ((¬R(x) ∧ ¬C(x) ∧ ¬S(x)) → ¬P(x))`
+
+Zuordnungsliste:
+
++ R(x): x ist rational
++ C(x): x besitzt die Fähigkeit, komplex zu kommunizieren
++ S(x): x hat ein Konzept von sich selbst, das über die Zeit hinweg besteht
++ P(x): x ist eine Person
+
+## Prädikatenlogische Analyse: Die Allquantifizierte Subjunktion
+
+Sätze, die sich formalisieren lassen als:
+
+> *Für alle x gilt: Wenn F(x), dann G(x).* (`∀x:F(x)→G(x)`)
+
+heißen allquantifizierte Subjunktion. 
+
+## Prädikatenlogische Analyse: Die Allquantifizierte Subjunktion
+
+::: {.callout-important}
++ Während *"F(a)"* ein wahrheitswertefähiger Satz ist, gilt das von *"F(x)"* nicht! 
+	+ Erst wenn die Variable über einen Quantor gebunden wird, bspw. *"Für alle x gilt: F(x)"*, wird daraus ein wahrheitswertefähiger Satz.
++ Ähnliches gilt für komplexere Konstruktionen, in denen mind. eine Variable *nicht gebunden ist*. Bspw.
+	+ Wenn F(x), dann G(x).
+	+ Für alle x gilt: F(x) oder G(x,y)
+::: 
+
+::: {.callout-warning}
+Häufig sehen allquantifizierte Subjunktionen wie normale Subjunktion aus.
+:::
+
+## Prädikatenlogische Analyse des Teilarguments
+
+Welche Konsequenzen hat das für die Analyse unseres Teilarguments? 
+
+```argdown
+(1) Föten sind weder rational noch besitzen sie
+    die Fähigkeit, komplex zu kommunizieren,
+    noch besitzen sie ein Konzept von sich selbst,
+    das über die Zeit hinweg besteht.
+    // ?
+(2) Wenn etwas weder rational ist, noch die Fähigkeit
+    besitzt, komplex zu kommunizieren, noch ein
+    Konzept von sich selbst hat, das über die Zeit
+    hinweg besteht, dann ist es keine Person.
+    // ∀x: G(x)→¬P(x)
+-- aus 1,2 mit --
+(3) Föten sind keine Personen.
+    // ?
+```
+
+Zuordnungsliste:
+
++ `G(x)`: x ist weder rational, noch besitzt die Fähigkeit, komplex zu kommunizieren, noch hat ein Konzept von sich selbst, das über die Zeit hinweg besteht
++ `P(x)`: x ist eine Person
+
+🤔 Wie können wir die anderen Sätze prädikatenlogisch formalisieren?
+
+## Prädikatenlogische Analyse des Teilarguments
+
+```argdown
+(1) Föten sind weder rational noch besitzen sie
+    die Fähigkeit, komplex zu kommunizieren,
+    noch besitzen sie ein Konzept von sich selbst,
+    das über die Zeit hinweg besteht.
+    // ∀x: F(x)→G(x)
+(2) Wenn etwas weder rational ist, noch die Fähigkeit
+    besitzt, komplex zu kommunizieren, noch ein
+    Konzept von sich selbst hat, das über die Zeit
+    hinweg besteht, dann ist es keine Person.
+    // ∀x: G(x)→¬P(x)
+-- aus 1,2 mit --
+(3) Föten sind keine Personen.
+    // ∀x: F(x)→¬P(x)
+```
+
+Zuordnungsliste:
+
++ `G(x)`: x ist weder rational, noch besitzt die Fähigkeit, komplex zu kommunizieren, noch hat ein Konzept von sich selbst, das über die Zeit hinweg besteht
++ `P(x)`: x ist eine Person
++ `F(x)`: x ist ein Fötus
+
+## Schlussmuster: Transitivität der allquantifizierten Subjunktion 
+
+Schematisch: mit den uns bekannten Schlussmustern:
+
+```argdown
+(1) Für alle x: Wenn F(x), dann G(x).
+    // ∀x: F(x)→G(x)
+(2) Für alle x: Wenn G(x), dann H(x).
+    // ∀x: G(x)→H(x)
+-- aus 1,2 mit Transitivität der allquantifizierten Subjunktion --
+(3) Für alle x: Wenn F(x), dann H(x).
+    // ∀x: F(x)→H(x)
+```
+
+## Stand der Rekonstruktion von `<A2 Pro-Choice-Argument>`
+
+```argdown
+<A2 Pro-Choice-Argument>
+
+(1) Föten sind weder rational noch besitzen sie
+    die Fähigkeit, komplex zu kommunizieren,
+    noch besitzen sie ein Konzept von sich selbst,
+    das über die Zeit hinweg besteht.
+    // ∀x: F(x)→G(x)
+(2) Wenn etwas weder rational ist, noch die Fähigkeit
+    besitzt, komplex zu kommunizieren, noch ein
+    Konzept von sich selbst hat, das über die Zeit
+    hinweg besteht, dann ist es keine Person.
+    // ∀x: G(x)→¬P(x)
+-- aus 1,2 mit Transitivität der allquantifizierten Subjunktion --
+(3) Föten sind keine Personen.
+    // ∀x: F(x)→¬P(x)
+(4) Nur Personen haben ein Recht auf Leben.
+-- aus 3,4 mit ?? --
+(5) Föten haben nicht ein Recht auf Leben.
+(6) Wenn Föten nicht ein Recht auf Leben haben,
+    dann ist Abtreibung moralisch zulässig.
+-- aus 5,6 mit ?? --
+(7) Abtreibung ist moralisch erlaubt.
+```
+
+
+<!-- 
+
+## Prädikatenlogische Analyse
+
+Was machen wir, wenn wir eine korrekte Analyse haben, aber keines der uns bekannten Schlussmuster passt?
+
+1. Wenn eine Maßnahme nicht zum Ziel führt, dann ist die Maßnahme sinnlos.
+2. Sinnlose Maßnahmen sind diskussionsunwürdig.
+3. Also: Maßnahmen, die nicht zum Ziel führen, sind diskussionsunwürdig.
+
+Form:
+
+1. Für alle x: Wenn F(x), dann G(x).
+2. Für alle x: Wenn G(x), dann H(x).
+3. Also: Für alle x: Wenn F(x), dann H(x).
+
+## Prädikatenlogische Analyse
+
+1. Für alle x: Wenn F(x), dann G(x).
+2. Für alle x: Wenn G(x), dann H(x).
+3. Also: Für alle x: Wenn F(x), dann H(x).
+
+Eine Möglichkeit: Ergänzung einer weiteren Prämisse, die die Gültigkeit des Schlusses ausdrückt.
+
+## Prädikatenlogische Analyse
+
+1. Für alle x: Wenn F(x), dann G(x).
+2. Für alle x: Wenn G(x), dann H(x).
+3. Wenn (i) gilt, dass *für alle x: Wenn F(x), dann G(x)* und (ii) gilt dass, *für alle x: Wenn G(x), dann H(x)*, dann gilt auch: *für alle x: Wenn F(x), dann H(x)*.
+4. Also (aus 1,2,3 mit Konjunktionseinf. & MP): Für alle x: Wenn F(x), dann H(x).
+
+Eine Möglichkeit: Ergänzung einer weiteren Prämisse, die die Gültigkeit des Schlusses ausdrückt.
+-->
+
+<!--
+## Prädikatenlogische Analyse
+
+Beispiel:
+
+> *"Petra arbeitet in der Chefetage von Siemens."*
+
+Welche Form hat der Satz?
+
+## Prädikatenlogische Analyse
+
+Beispiel:
+
+> *"Petra arbeitet in der Chefetage von Siemens."*
+
+Möglichkeiten:
+
+1. p
+2. F(a)
+	+ a: Petra
+	+ F(x): x arbeitet in der Chefetage von Siemens
+3. F(a,b)
+	+ a: Petra
+	+ b: die Chefetage von Siemens
+	+ F(x,y): x arbeitet in/bei y
+
+## Prädikatenlogische Analyse
+
+Beispiel:
+
+> *"Frauen, die in Chefetagen arbeiten sind durchsetzungsfähig und werden immer von einigen Kolleginnen beneidet."*
+
+Welche Form hat der Satz?
+
+## Prädikatenlogische Analyse
+
+> *"Frauen, die in Chefetagen arbeiten sind durchsetzungsfähig und werden immer von einigen Kolleginnen beneidet."*
+
++ Möglichkeiten:
+	1. p
+	2. Für alle x gilt: Wenn F(x), dann (i) G(x) und (ii) es gibt y: H(x,y) und K(x,y).
+		+ F(x): x ist eine Chefetagenfrau
+		+ G(x): x ist durchsetzungsfähig
+		+ H(x,y): y ist eine Kollegin von x
+		+ K(x,y): y beneidet x
+	3. Für alle x gilt: Wenn F(x), dann (i) G(x) und (ii) es gibt y: H(x,y).
+		+ F(x): x ist eine Chefetagenfrau
+		+ G(x): x ist durchsetzungsfähig
+		+ H(x,y): y ist eine Kollegin von x und y beneidet x
+ 
+
+## Unterbestimmtheit der Form
+
+Meistens gibt es mehrere Möglichkeiten die logisch-semantische Form eines Satzes anzugeben.
+
++ Wie tief muss man nun aber analysieren?
+
+
+## Unterbestimmtheit der Form
+
+Meistens gibt es mehrere Möglichkeiten die logisch-semantische Form eines Satzes anzugeben.
+
++ Wie tief muss man nun aber analysieren?
+
+Rezept: Finde eine möglichst einfache Form, so dass es gelingt, die Gültigkeit eines Arguments nachzuweisen.
+
+-->
+
+## Ende
+
+::: {.r-stack style="font-size: 2em; margin-top: 3em;"}
+🙏 Danke!
+:::

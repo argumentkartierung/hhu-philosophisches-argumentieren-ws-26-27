@@ -133,8 +133,14 @@ website:
 
 
 
-        - text: "Sitzung 10"
+        - section: "Sitzung 10"
           href: content/modules/sitzung-10.qmd
+          contents:
+            - text: "Notizen"
+              href: "content/notes/notes-10.qmd"
+            - text: "\u00dcbungsblatt"
+              href: "content/assignments/assignment-10.qmd"
+
 
 
 

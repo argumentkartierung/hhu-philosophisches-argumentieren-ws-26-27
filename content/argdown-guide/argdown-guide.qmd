@@ -41,7 +41,7 @@ format:
 crossref:
   custom:
     - kind: float
-      reference-prefix: Argdown Beispiel
+      reference-prefix: Argdown-Beispiel
       key: ad
       latex-env: ad
     - kind: float
@@ -168,8 +168,6 @@ Hauptthese
   <- <A2>: Formulierung des
      Einwands gegen die Hauptthese
 ```
-
-Beispiel-Caption
 
 :::
 

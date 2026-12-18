@@ -28,84 +28,22 @@ Lesen Sie als Vorbereitung für die kommende Sitzung den unteren Textabschnitt u
 
 ::: {.line-numbers}
 
-The above considerations suggest that whether abortion is morally permissible boils down to the question of whether fetuses have the right to life. An argument that fetuses either have or lack the right to life must be based
-upon some general criterion for having or lacking the right to life. Opponents of abortion, on the one hand, look around for the broadest possible plausible criterion, so that fetuses will fall under it. This explains why classic arguments against abortion appeal to the criterion of being human [...]. This criterion appears plausible: The claim
-that all humans, whatever their race, gender, religion or age, have the right to life seems evident enough. In addition, because the fetuses we are concerned with do not, after all, belong to another species, they are clearly human. Thus, the syllogism that generates the conclusion that fetuses have the right to life is apparently sound.
+The above considerations suggest that whether abortion is morally permissible boils down to the question of whether fetuses have the right to life. An argument that fetuses either have or lack the right to life must be based upon some general criterion for having or lacking the right to life. Opponents of abortion, on the one hand, look around for the broadest possible plausible criterion, so that fetuses will fall under it. This explains why classic arguments against abortion appeal to the criterion of being human [...]. This criterion appears plausible: The claim that all humans, whatever their race, gender, religion or age, have the right to life seems evident enough. In addition, because the fetuses we are concerned with do not, after all, belong to another species, they are clearly human. Thus, the syllogism that generates the conclusion that fetuses have the right to life is apparently sound.
 
-On the other hand, those who believe abortion is morally permissible
-wish to find a narrow, but plausible, criterion for possession of the right to
-life so that fetuses will fall outside of it. This explains, in part, why the standard pro-choice arguments in the philosophical literature appeal to the criterion of being a person [...]. This criterion appears plausible: The claim that only
-persons have the right to life seems evident enough. Furthermore, because
-fetuses neither are rational nor possess the capacity to communicate in complex ways nor possess a concept of self that continues through time, no fetus
-is a person. Thus, the syllogism needed to generate the conclusion that no
-fetus possesses the right to life is apparently sound. Given that no fetus possesses the right to life, a woman’s right to control her own body easily generates the general right to abortion. The existence of two apparently
-defensible syllogisms which support contrary conclusions helps to explain
-why partisans on both sides of the abortion dispute often regard their opponents as either morally depraved or mentally deficient.
+On the other hand, those who believe abortion is morally permissible wish to find a narrow, but plausible, criterion for possession of the right to life so that fetuses will fall outside of it. This explains, in part, why the standard pro-choice arguments in the philosophical literature appeal to the criterion of being a person [...]. This criterion appears plausible: The claim that only persons have the right to life seems evident enough. Furthermore, because fetuses neither are rational nor possess the capacity to communicate in complex ways nor possess a concept of self that continues through time, no fetus is a person. Thus, the syllogism needed to generate the conclusion that no fetus possesses the right to life is apparently sound. Given that no fetus possesses the right to life, a woman’s right to control her own body easily generates the general right to abortion. The existence of two apparently defensible syllogisms which support contrary conclusions helps to explain why partisans on both sides of the abortion dispute often regard their opponents as either morally depraved or mentally deficient.
 
-Which syllogism should we reject? The anti-abortion syllogism is usually
-attacked by attacking its major premise: the claim that whatever is biologically human has the right to life. This premise is subject to scope problems
-because the class of the biologically human includes too much: human
-cancer-cell cultures are biologically human, but they do not have the right to
-life. Moreover, this premise also is subject to moral-relevance problems: the
-connection between the biological and the moral is merely assumed. It is
-hard to think of a good argument for such a connection. If one wishes to consider the category of “human” a moral category, as some people find it plausible to do in other contexts, then one is left with no way of showing that the
-fetus is fully human without begging the question. Thus, the classic antiabortion argument appears subject to fatal difficulties.
+Which syllogism should we reject? The anti-abortion syllogism is usually attacked by attacking its major premise: the claim that whatever is biologically human has the right to life. This premise is subject to scope problems because the class of the biologically human includes too much: human cancer-cell cultures are biologically human, but they do not have the right to life. Moreover, this premise also is subject to moral-relevance problems: the connection between the biological and the moral is merely assumed. It is hard to think of a good argument for such a connection. If one wishes to consider the category of “human” a moral category, as some people find it plausible to do in other contexts, then one is left with no way of showing that the fetus is fully human without begging the question. Thus, the classic antiabortion argument appears subject to fatal difficulties.
 
-These difficulties with the classic anti-abortion argument are well known
-and thought by many to be conclusive. The symmetrical difficulties with the
-classic pro-choice syllogism are not as well recognized. The pro-choice syllogism can be attacked by attacking its major premise: Only persons have the
-right to life. This premise is subject to scope problems because the class of
-persons includes too little: infants, the severely retarded, and some of the
-mentally ill seem to fall outside the class of persons as the supporter of
-choice understands the concept. The premise is also subject to moral-relevance
-problems: Being a person is understood by the pro-choicer as having certain
-psychological attributes. If the pro-choicer questions the connection between the biological and the moral, the opponent of abortion can question
-the connection between the psychological and the moral. If one wishes to
-consider “person” a moral category, as is often done, then one is left with no
-way of showing that the fetus is not a person without begging the question.
+These difficulties with the classic anti-abortion argument are well known and thought by many to be conclusive. The symmetrical difficulties with the classic pro-choice syllogism are not as well recognized. The pro-choice syllogism can be attacked by attacking its major premise: Only persons have the right to life. This premise is subject to scope problems because the class of persons includes too little: infants, the severely retarded, and some of the mentally ill seem to fall outside the class of persons as the supporter of choice understands the concept. The premise is also subject to moral-relevance problems: Being a person is understood by the pro-choicer as having certain psychological attributes. If the pro-choicer questions the connection between the biological and the moral, the opponent of abortion can question the connection between the psychological and the moral. If one wishes to consider “person” a moral category, as is often done, then one is left with no way of showing that the fetus is not a person without begging the question.
 
-Pro-choicers appear to have resources for dealing with their difficulties
-that opponents of abortion lack. Consider their moral-relevance problem. A
-pro-choicer might argue that morality rests on contractual foundations and
-that only those who have the psychological attributes of persons are capable
-of entering into the moral contract and, as a consequence, being a member
-of the moral community. [...] The great advantage of this contractarian approach to morality is that it seems
-far more plausible than any approach the anti-abortionist can provide. The
-great disadvantage of this contractarian approach to morality is that it adds
-to our earlier scope problems by leaving it unclear how we can have the
-duty not to inflict pain and suffering on animals.
+Pro-choicers appear to have resources for dealing with their difficulties that opponents of abortion lack. Consider their moral-relevance problem. A pro-choicer might argue that morality rests on contractual foundations and that only those who have the psychological attributes of persons are capable of entering into the moral contract and, as a consequence, being a member of the moral community. [...] The great advantage of this contractarian approach to morality is that it seems far more plausible than any approach the anti-abortionist can provide. The great disadvantage of this contractarian approach to morality is that it adds to our earlier scope problems by leaving it unclear how we can have the duty not to inflict pain and suffering on animals.
 
-Contractarians have tried to deal with their scope problems by arguing that
-duties to some individuals who are not persons can be justified even though
-those individuals are not contracting members of the moral community. For
-example, Kant argued that, although we do not have direct duties to animals,
-we “must practice kindness towards animals, for he who is cruel to animals
-becomes hard also in his dealings with men” (Kant, 1963, p. 240). Feinberg argues that infanticide is wrong, not because infants have the right to life, but
-because our society’s protection of infants has social utility. If we do not treat
-infants with tenderness and consideration, then when they are persons they
-will be worse off and we will be worse off also (Feinberg, 1986, p. 271).
+Contractarians have tried to deal with their scope problems by arguing that duties to some individuals who are not persons can be justified even though those individuals are not contracting members of the moral community. For example, Kant argued that, although we do not have direct duties to animals, we “must practice kindness towards animals, for he who is cruel to animals becomes hard also in his dealings with men” (Kant, 1963, p. 240). Feinberg argues that infanticide is wrong, not because infants have the right to life, but because our society’s protection of infants has social utility. If we do not treat infants with tenderness and consideration, then when they are persons they will be worse off and we will be worse off also (Feinberg, 1986, p. 271).
 
-These moves only stave off the difficulties with the pro-choice view; they
-do not resolve them. Consider Kant’s account of our obligations to animals.
-Kantians certainly know the difference between persons and animals. Therefore, no true Kantian would treat persons as she would treat animals. Thus,
-Kant’s defense of our duties to animals fails to show that Kantians have a
-duty not to be cruel to animals. Consider Feinberg’s attempt to show that infanticide is wrong even though no infant is a person. All Feinberg really
-shows is that it is a good idea to treat with care and consideration the infants
-we intend to keep. That is quite compatible with killing the infants we intend to discard. This point can he supported by an analogy with which any
-pro-choicer will agree. There are plainly good reasons to treat with care and
-consideration the fetuses we intend to keep. This is quite compatible with
-aborting those fetuses we intend to discard. Thus, Feinberg’s account of the
-wrongness of infanticide is inadequate.
+These moves only stave off the difficulties with the pro-choice view; they do not resolve them. Consider Kant’s account of our obligations to animals. Kantians certainly know the difference between persons and animals. Therefore, no true Kantian would treat persons as she would treat animals. Thus, Kant’s defense of our duties to animals fails to show that Kantians have a duty not to be cruel to animals. Consider Feinberg’s attempt to show that infanticide is wrong even though no infant is a person. All Feinberg really shows is that it is a good idea to treat with care and consideration the infants we intend to keep. That is quite compatible with killing the infants we intend to discard. This point can he supported by an analogy with which any pro-choicer will agree. There are plainly good reasons to treat with care and consideration the fetuses we intend to keep. This is quite compatible with aborting those fetuses we intend to discard. Thus, Feinberg’s account of the wrongness of infanticide is inadequate.
 
-Accordingly, we can see that a contractarian defense of the pro-choice
-personhood syllogism fails. The problem arises because the contractarian
-cannot account for our duties to individuals who are not persons, whether
-these individuals are animals or infants. Because the pro-choicer wishes to
-adopt a narrow criterion for the right to life so that fetuses will not be included, the scope of her major premise is too narrow. Her problem is the opposite of the problem the classic opponent of abortion faces.
+Accordingly, we can see that a contractarian defense of the pro-choice personhood syllogism fails. The problem arises because the contractarian cannot account for our duties to individuals who are not persons, whether these individuals are animals or infants. Because the pro-choicer wishes to adopt a narrow criterion for the right to life so that fetuses will not be included, the scope of her major premise is too narrow. Her problem is the opposite of the problem the classic opponent of abortion faces.
 
-The argument of this section has attempted to establish, albeit briefly, that
-the classic antiabortion argument and the pro-choice argument favored by
-most philosophers both face problems that are mirror images of one another.
-A stand-off results. The abortion debate requires a different strategy [@marquis_argument_2007]. 
+The argument of this section has attempted to establish, albeit briefly, that the classic antiabortion argument and the pro-choice argument favored by most philosophers both face problems that are mirror images of one another. A stand-off results. The abortion debate requires a different strategy [@marquis_argument_2007]. 
 
 :::

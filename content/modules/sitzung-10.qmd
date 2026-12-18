@@ -1,6 +1,6 @@
 ---
 title: "Sitzung 10 (18.12.2026)"
-subtitle: "Rekonstruktion von Argumenten mit allgemeinen Prinzipien, Teil 1 (online)" 
+subtitle: "Rekonstruktion von Argumenten mit allgemeinen Prinzipien, Teil 1" 
 date: "2026-12-18"
 status: "published"
 lang: "de"
@@ -29,6 +29,22 @@ Zentrale Fragen:
 
 
 
+
+
+
+
+
+## {{< fa display >}} Folien
+
+ [Folien im Vollbildmodus](../slides/folien-sitzung-10.html){target="_blank"}   | [Folien als PDF](../slides/folien-sitzung-10.pdf){target="_blank"} 
+
+
+```{=html}
+<iframe class="slide-deck" src="../slides/folien-sitzung-10.html" height="420" width="747" style="border: 1px solid #123233;"></iframe>
+```
+
+
+
  
 
 <!-- Uncomment the following section to add content to the module page. You can use Markdown and Quarto syntax. -->
@@ -38,6 +54,29 @@ Zentrale Fragen:
 
 TODO: Add content.
 -->
+
+
+
+## {{< fa folder-open >}} Materialien
+
+
+
+
+- **Folien**: [{{< fa link >}}](../slides/folien-sitzung-10.html) | [{{< fa file-pdf >}}](../slides/folien-sitzung-10.pdf)
+
+
+
+
+
+- **Notizen**: [{{< fa link >}}](../notes/notes-10.html) | [{{< fa file-pdf >}}](../notes/notes-10.pdf)
+
+
+
+
+
+- **Übungsblatt**: [{{< fa link >}}](../assignments/assignment-10.html) | [{{< fa file-pdf >}}](../assignments/assignment-10.pdf)
+
+
 
 
 

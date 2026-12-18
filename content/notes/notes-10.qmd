@@ -1,0 +1,46 @@
+---
+title: "Notizen: Sitzung 10 (18.12.2026) - Rekonstruktion von Argumenten mit allgemeinen Prinzipien, Teil 1"
+date: "2026-12-18"
+author: "Sebastian Cacean"
+organization: "Heinrich-Heine-Universität Düsseldorf"
+institute: "Institut für Philosophie"
+email: "sebastian.cacean@hhu.de"
+course: "Übung Philosophisches Argumentieren"
+term: "WS 26/27"
+lang: "de"
+format:
+  html: default
+  pdf: default 
+---
+
+## Einfache Argumentkarte des Marquis Texts
+
+Die folgende studentische Argumentkarte stellt eine Möglichkeit dar, die Makrostruktur es Marquis-Textes zu verstehen:
+
+```argdown-map
+[T1]:Abtreibung ist moralisch vertretbar
+    <- <A1 Pro-Life-Argument>: Weil Föten biologisch gesehen Menschen sind, haben sie ein Recht auf Leben und dürfen nicht abgetrieben werden. #con
+        <- <A3 Weite des Definitionsbereichs>: Der Definitionsbereich von "biologisch gesehen Menschen" ist zu weit, weil sie auch Krebszellen miteinschließt. 
+        <- <A4 Biologie-Moral-Problem>: Wenn man "Mensch" als moralische Kategorie betrachten möchte, dann ist es unmöglich zu zeigen, dass ein Fötus ein vollwertiger Mensch ist, ohne in einen Zirkelschluss zu geraten.
+            <+ [T2]: Die biologischen Spezieszugehörigkeit steht in keinem Zusammenhang mit moralischer Relevanz.
+    <+ <A2 Pro-Choice-Argument>: Weil Föten keine Personen sind, haben sie kein Recht auf Leben und dürfen abgetrieben werden. 
+        <- <A5 Psychologie-Moral-Problem>: Wenn man "Person" als moralische Kategorie betrachten möchte, dann ist es unmöglich zu zeigen, dass ein Fötus keine Person ist, ohne in einen Zirkelschluss zu geraten. #(con)
+            <- <A7 Kontrakt-Argument>: Moral hat ein vertragliches Fundament und nur diejenigen, die die psychologischen Attribute einer Person haben, können einen solchen Vertrag eingehen und damit zur moralischen Gemeinschaft gehören. 
+                <- [T4]
+            <+ [T3]:  Das Vorhandensein von bestimmten psychologischen Eigenschaften steht in keinem Zusammenhang mit moralischer Relevanz. #(con)
+         <- <A6 Enge des Definitionsbereichs>: Der Definitionsbereich von "Person" ist zu eng, weil sie Babys und Menschen mit einer starken geistigen Behinderung ausschließt und ihnen Rechte abspricht. #(con)
+         <- <A8>: Nur weil jemand keine Person ist, heißt das nicht, dass er/sie schlecht behandelt werden darf oder keine Rechte hat.
+            <- [T4]: Der Kontraktualismus kann nicht begründen, warum Nicht-Personen von Personen auch gut behandelt werden und Rechte haben sollen. #(con)
+```
+
+Fragen zur Karte:
+
++ Gibt es weitere Argumente, die im Text genannt werden und ergänzt werden sollten?
++ Gibt es alternative Möglichkeiten, die Argumentbeziehungen zu verstehen?
++ Was hätten Sie anders gemacht?
++ Was fällt Ihnen auf?
+
+Identifizierung von Verständnisfragen: Welche Analyse- bzw. Verständnisfragen ergeben sich mit und aus der Argumentkarte? Wie könnte man diese Fragen durch die Rekonstruktion von Argumenten beantworten:
+
++ ...
+
